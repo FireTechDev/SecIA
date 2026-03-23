@@ -1,0 +1,6 @@
+.DS_Store
+
+# Intermediate extraction attempts kept locally, not part of the repo payload.
+/gpt-upload-pack/
+/output/sdis31-cache/
+/output/sdis31-cache-clean/

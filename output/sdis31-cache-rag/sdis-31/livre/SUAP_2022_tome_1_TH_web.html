@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application SSUAP SDIS 31</title>
+    <link rel="stylesheet" href="/sdis-31/assets/style/style.css">
+    <link rel="stylesheet" href="/sdis-31/instance_assets/style/custom.css">
+    <link rel="manifest" href="/sdis-31/manifest.webmanifest">
+
+    <link rel="icon" href="/sdis-31/instance_assets/logo-512.png" />
+    <link rel="apple-touch-icon" href="/sdis-31/instance_assets/logo-512.png" />
+    <meta name="theme-color" content="#fff">
+
+
+
+
+</head>
+<body class="body">
+    <header class="header">
+        
+    <h1 class="heading1">
+        <a href="/sdis-31/" title="Retour à l'accueil" class="identity-container">
+            <img width="52" src="/sdis-31/instance_assets/logo-512.png" class="header-logo" />&nbsp;
+            <span>Application SSUAP SDIS 31</span>
+        </a>
+        <span id="offline-witness" ></span>
+        <button id="btn-open-floating-menu" style="margin-left: auto; display: none; ">
+            <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                >
+                <path
+                    d="M2 6C2 5.44772 2.44772 5 3 5H21C21.5523 5 22 5.44772 22 6C22 6.55228 21.5523 7 21 7H3C2.44772 7 2 6.55228 2 6Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M2 12.0322C2 11.4799 2.44772 11.0322 3 11.0322H21C21.5523 11.0322 22 11.4799 22 12.0322C22 12.5845 21.5523 13.0322 21 13.0322H3C2.44772 13.0322 2 12.5845 2 12.0322Z"
+                    fill="currentColor"
+                />
+                <path
+                    d="M3 17.0645C2.44772 17.0645 2 17.5122 2 18.0645C2 18.6167 2.44772 19.0645 3 19.0645H21C21.5523 19.0645 22 18.6167 22 18.0645C22 17.5122 21.5523 17.0645 21 17.0645H3Z"
+                    fill="currentColor"
+                />
+            </svg>
+        </button>
+    </h1>
+
+<script>
+    window.addEventListener('DOMContentLoaded', () => {
+        checkOnline()
+        .then(res => {
+            if (!res) {
+                document.querySelector('#offline-witness').innerHTML = '<img src="/sdis-31/assets/images/offline.png" width="38" title="L\'application fontionne actuellement en mode hors-ligne"/>'; 
+            } else {
+                document.querySelector('#offline-witness').textContent = ''; 
+            }
+        }); 
+    }); 
+</script>    </header>
+
+<nav class="navigation-menu navigation-menu--closed">
+	<div class="page-sommaire navigation-menu__content">
+		<div class="button-container">
+			<button id="close-floatting-menu-btn">
+				<svg width="32"height="32"viewBox="0 0 24 24" fill="none"xmlns="http://www.w3.org/2000/svg"><path d="M6.2253 4.81108C5.83477 4.42056 5.20161 4.42056 4.81108 4.81108C4.42056 5.20161 4.42056 5.83477 4.81108 6.2253L10.5858 12L4.81114 17.7747C4.42062 18.1652 4.42062 18.7984 4.81114 19.1889C5.20167 19.5794 5.83483 19.5794 6.22535 19.1889L12 13.4142L17.7747 19.1889C18.1652 19.5794 18.7984 19.5794 19.1889 19.1889C19.5794 18.7984 19.5794 18.1652 19.1889 17.7747L13.4142 12L19.189 6.2253C19.5795 5.83477 19.5795 5.20161 19.189 4.81108C18.7985 4.42056 18.1653 4.42056 17.7748 4.81108L12 10.5858L6.2253 4.81108Z" fill="currentColor"/></svg>
+			</button>
+		</div>
+							<script> // load and activate menu in front : 
+					fetch("https://spf-editions.fr/sdis-31/instance_content/html/SUAP_2022_tome_1_TH_web_sommaire.html")
+						.then(res => { 
+							if (res.status !== 200) { return } // sommaire non trouvé
+							res.text()
+								.then(text => {
+									document.querySelector('#btn-open-floating-menu').style.display = "block"; 
+									document.querySelector('.button-container').insertAdjacentHTML('afterend', text)
+								})
+						})
+				</script>
+				</div>
+	<div class="navigation-menu__fullscreen-bg"></div>
+</nav>
+
+<main class="page page-liseuse">
+    				<iframe id="reader" src='/sdis-31/instance_content/html/SUAP_2022_tome_1_TH_web.html' style='position:fixed;left:0; width:100%; height:95vh; border:none; background-color: #fff; '></iframe>
+			</main>
+
+
+
+<script>
+	//navigate to anchor in hash
+	let iframeContent = document.querySelector('iframe#reader').contentDocument; 
+	window.addEventListener('hashchange', event => {
+		navigateToAnchor(); 
+	})
+
+
+	// pages loader for big books : 
+	let nameOfBook = window.location.href.split('/')[ window.location.href.split('/').length - 1 ]; 
+	const dico = {
+		"SUAP_2022_tome_1_TH_web": 820, 
+		"SUAP_2022_tome_2_FT_web": 523
+	}
+
+	let theoricNumberOfPages = dico[nameOfBook]; 
+	window.addEventListener("DOMContentLoaded", event => {
+		let start = Date.now();  //start is not defined
+		const readerIframe = document.querySelector('iframe#reader'); 
+		if (typeof readerIframe !== 'undefined') { 
+			setLoader(theoricNumberOfPages); 
+			launchFakesCounter(6000, theoricNumberOfPages);
+			readerIframe.addEventListener('load', event => {
+				navigateToAnchor(); 
+				readerIframe.style.opacity = 1; 
+				removeLoader();
+			})
+		} else { 
+			console.log('null readerIframe'); 
+			navigateToAnchor();
+		}
+
+	})
+
+	function navigateToAnchor() {
+		let iframeContent = document.querySelector('iframe#reader').contentDocument; 
+		let target = location.hash; 
+		if (!target) { return } 
+		const elementTarget = document.querySelector('iframe#reader').contentDocument.querySelector(target); 
+		if (elementTarget) { elementTarget.scrollIntoView() } else { return }
+		if (navigationMenuIsOpen()) { toggleFloattingMenu() }
+	}
+
+	function navigationMenuIsOpen() {
+		let menuContainer = document.querySelector('nav.navigation-menu'); 
+		return !menuContainer.classList.contains('navigation-menu--closed'); 
+	}
+
+	/**
+	 * Set iframe correct height
+	 */
+	function setIframeHeight() {
+		let headerHeight = document.querySelector('header').offsetHeight; 
+		let footerHeight = document.querySelector('.footer').offsetHeight; 
+		// document.getElementById('reader').style.height = `calc(100vh - ${headerHeight}px)`; 
+		document.getElementById('reader').style.height = `${innerHeight - headerHeight}px`; 
+	}
+	window.addEventListener('DOMContentLoaded', setIframeHeight); 
+	window.addEventListener('resize', setIframeHeight); 
+	
+
+
+	/**
+	 * Loader 
+	 */
+
+	function setLoader(numberOfPages = -1) {
+		let css = `
+			#rolling-number {
+				display: inline-block; 
+				width: 28px; 
+				text-align: right; 
+			}
+			.pulsing {
+				animation: pulse 1020ms linear infinite both;
+			}
+			@keyframes pulse {
+				0% { opacity: .8; }
+				50% { opacity: 0; }
+				100% { opacity: .8; }
+			}
+
+			`; 
+
+		document.head.insertAdjacentHTML('beforeend', `<style>${css}</style>`); 
+
+		let countingLoadingPagesHTML = ''; 
+		if (numberOfPages > -1) {
+			countingLoadingPagesHTML = `<p id="pagination-container" style="display: none; ">Pages : <span id="rolling-number"></span>/${numberOfPages}</p>`; 
+		}
+		let newInsert = 	`<div id="loading-loader" style="width: 100%; height: 100%; position: fixed; z-index: 502; display: flex; justify-content: center; align-items: center; ">
+								<img class="loader-icon" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAABmJLR0QA/wD/AP+gvaeTAAABWklEQVRIie2Wu0oDQRSGv2yXF1Bb9QHU0liIhRfwAuJTCVZeXsALaymKTxBMJcFe7BM7EyNosxbzD7vEzc5mZ40W+8NhmDPn/P/M4cwwUOGP0QSikqyZJhD86vYNojRnrUjSGBjJP4kTFxL+8OB+9xHuaGxgypbHVoZyCwm3NO474pI4GMothF1Mg/WA6RzxM0BfOds+wgHQFtEt2RUKgHvFPuK+MU4sEp/iZARhAJwRV2fBV9RiE/gScQjUE2t14Fprn8B6WaIWa0BXAg8Jf0u+LrCal2ycB8Rel7L4cmGLuNRX/Cx1SFzqjbJElzCvUAQck37qGnCqmD6mIb0QAE8ivMF9ne4U23bEOrEnojdgSr55TBe/ykL5wDwyPeXs+AhfiuRQ8znizk5aB5hVzJF85z7CLyJZ1vwiRdSaFWpo/uwjPMgQctkgi7j6gVjYX6Yv/t8vs8LE8A240XpeDGUFCgAAAABJRU5ErkJggg==">
+								${countingLoadingPagesHTML}
+							</div>
+							`; 
+		document.body.insertAdjacentHTML('beforeend', newInsert); 
+		document.querySelector('#loading-loader').addEventListener('click', () => {
+			removeLoader(); 
+		})
+	}
+
+	function launchFakesCounter(totalTime, maxxx = 1000) {
+		if (!document.getElementById('pagination-container')) { return; }
+
+		document.getElementById('pagination-container').style.display = "block"; 
+		let intervalTime = totalTime / maxxx; 
+		elt = document.querySelector('#rolling-number'); 
+
+		//init content of rolling number : 
+		let currentN = elt.textContent ? parseInt(elt.textContent) : Math.floor(maxxx / 4 ); 
+		
+		const interval = setInterval(() => {
+			if (elt.textContent == 0) { elt.textContent = 0 }
+			currentN = parseInt(elt.textContent); 
+			if (currentN >= maxxx-1) { 
+				clearInterval(interval); 
+				elt.parentNode.classList.add('pulsing'); 
+			}
+			currentN ++; 
+			elt.textContent = String(currentN).padStart(String(maxxx).length, '0'); 
+		}, intervalTime);
+	}
+
+
+	function removeLoader() {
+		const loader = document.querySelector('#loading-loader'); 
+		if (loader) { loader.remove() }
+	}
+
+	function waitDuring(time) {
+		return new Promise(resolve => {
+			setTimeout(() => {
+				resolve(); 
+			}, time);
+		})
+	}
+
+</script>
+
+<script> 
+	/**
+	 * Handle the stylesheet of sommaires : 
+	 * PBM : sommaire can't have its stylesheet because of mess in relative links
+	 * So : FIX = parse the content of the iframe reader to get the internal stylesheet <link> tag, then insert it automatically in the 'contenu.php' view head
+	 */
+	window.addEventListener("DOMContentLoaded", event => {
+		const readerIframe = document.getElementById('reader'); 
+		readerIframe.addEventListener('load', event => {
+			let doc = readerIframe.contentDocument;
+			// insert content Styles : 
+			const stylesLinks = doc.querySelectorAll('link[rel="stylesheet"]'); 
+			for (let i = 0; i < stylesLinks.length; i++) {
+				document.head.insertAdjacentHTML('beforeend', `<link rel='stylesheet' href='${stylesLinks[i].href}' type='text/css'>`); 
+			}
+			// insert content Scripts
+			const scriptsLinks = doc.querySelectorAll('script'); 
+			scriptsLinks.forEach(script => {
+				let newScript = document.createElement('script'); 
+				newScript.src = script.src; 
+				document.querySelector('head').appendChild(newScript); 
+			}); 
+		})
+	})
+
+
+
+
+
+
+
+	// RESIZE
+	
+</script>
+
+
+
+<script>
+	if (typeof bc === 'undefined') { 
+		var bc = new BroadcastChannel('broadcast_channel'); 
+	}
+	
+	bc.onmessage = (event) => {
+
+		let messageName = event.data.split('\n\n')[0]; 
+		let messageData = event.data.split('\n\n')[1]; 
+
+		if (messageName === "update-breadcrumb") {
+			let breadcrumbObjet = JSON.parse(messageData); 
+			let breadcrumbContainer = document.querySelector('h1.heading1 span'); 
+			let formatedBreadcrumb = `${breadcrumbObjet.headingLevel2 ? '<span class="breadcrumb-level2">'+breadcrumbObjet.headingLevel2+'</span>' : ''}` + `${breadcrumbObjet.headingLevel3 ? '<span class="breadcrumb-level3">/ ' + breadcrumbObjet.headingLevel3 + '</span>' : ''}`; 
+			breadcrumbContainer.innerHTML = formatedBreadcrumb; 
+		}
+	}
+
+</script>
+
+
+
+
+<style>
+	/* Style supplémentaire pour le menu SSUAP  */
+	.navigation-menu a p {
+		margin: 6px 0 6px 12px; 
+		padding: 6px 12px; 
+		border-radius: 4px; 
+	}
+	.navigation-menu a p.prompt, .ft-link.prompt {
+		color: var(--prompt); 
+		background-color: var(--prompt_light);
+	}
+	.navigation-menu a p.vsav, .ft-link.vsav {
+		color: var(--vsav); 
+		background-color: var(--vsav_light);
+	}
+	.navigation-menu a p.chefagres, .ft-link.chefagres {
+		color: var(--chefagres); 
+		background-color: var(--chefagres_light);
+	}
+	.navigation-menu a p.appro, .ft-link.appro {
+		color: var(--appro); 
+		background-color: var(--appro_light);
+	}
+	.navigation-menu a p.detaild-sommaire-link {
+		color: #515151; 
+		font-style: italic; 
+		font-weight: 600; 
+		font-size: .95em; 
+		text-align: right; 
+	}
+
+	.ft-link {
+		display: block; 
+		margin: 6px 0 6px 16px;
+		padding: 6px;
+		border-radius: 4px;
+		font-size: 1.2em;
+		font-weight: bold; 
+	}
+
+
+
+
+
+</style>
+<script>
+
+
+	// toggle les liens de niveau 2 
+	window.addEventListener('menuLoaded', () => {
+		// document.querySelectorAll('div.level-h1').forEach(elt => {
+		// 	elt.addEventListener('click', event => {
+		// 		event.preventDefault(); 
+
+		// 		let h1Clicked = event.currentTarget.dataset.target; 
+				
+		// 		console.log(document.querySelectorAll(`a.level-h2[data-arborescence="${h1Clicked}"]`))
+		// 		document.querySelectorAll(`a.level-h2[data-arborescence="${h1Clicked}"]`).forEach(elt => {
+		// 			elt.classList.toggle('displaynone')
+		// 		})
+		// 	})
+		// })
+
+		document.querySelectorAll('[data-chapter-id]').forEach(elt => {
+			elt.addEventListener('click', event => {
+				event.preventDefault()
+				// console.log( elt.dataset.chapterId )
+				document.querySelectorAll(`[data-arborescence="${elt.dataset.chapterId }"]`).forEach(elt => {
+					elt.classList.toggle('unshow')
+				})
+			})
+		})
+	})
+
+</script>
+
+<footer class="footer">
+    <div style="display: flex; flex-wrap: wrap; ">
+        <div style="margin-right: auto; ">&copy;&nbsp;SPF-Éditions / FS 2026&nbsp;</div>
+                            <a href="/sdis-31/admin/" style="border-bottom: solid 1px #fff; ">Administration</a>
+                        <a href="/sdis-31/aide" style="margin-left: 1em; border-bottom: solid 1px #fff; ">Aide</a>
+        <a href="/sdis-31/installation" style="margin-left: 1em; padding: 1px 6px; outline: solid 1px #fff; ">Installation</a>
+    </div>
+</footer>
+
+
+
+
+
+
+
+<!-- <script src="/sdis-31/assets/script/disable.js"></script> -->
+<script src="/sdis-31/config.js"></script>
+<script src="/sdis-31/version.js"></script>
+<script src="/sdis-31/assets/script/cache.js"></script>
+<script src="/sdis-31/assets/script/ux.js"></script>
+<script src="/sdis-31/assets/script/Modale.js"></script>
+<script> checkHTTPS(); // check if user is on HTTPS </script>
+<script>let UserIsLoggued = true;</script>
+<script src="/sdis-31/instance_assets/script/custom.js"></script>
+
+
+
+<script>
+    // debug session state : 
+    // console.log('_SESSION : ', []); 
+</script>
+
+
+<script>
+    window.addEventListener('DOMContentLoaded', async () => {
+        if (window.location.href.includes(PATH + '/sommaire')) {
+            let sizeOfCacheContent = await calculateSizeOfCacheContent()
+            console.log( "displayOfflineInfoBlock( sizeOfCacheContent ) :: ", sizeOfCacheContent)
+            displayOfflineInfoBlock( sizeOfCacheContent );
+        }
+    }); 
+</script>
+
+
+
+
+<script>
+
+    async function getAllCacheableRequests() {
+        let _OUTPUT = []; 
+
+        // pdf natifs : 
+        const allNativePDFContents = document.querySelectorAll('[data-content-type="pdf"]:not(.custom-documents *)'); 
+        let listOfNativePdf = []; 
+        for (let i = 0; i < allNativePDFContents.length; i++) {
+            let urlPath = allNativePDFContents[i].href.split('#')[0]; 
+            if (listOfNativePdf.indexOf(urlPath) === -1) {
+                listOfNativePdf.push(urlPath); 
+            }
+        }
+        listOfNativePdf.forEach(url => {
+            let name = url.split('/')[url.split('/').length-1]
+            _OUTPUT.push(`${PATH}/liseuse/${name}`)
+            _OUTPUT.push(`${PATH}/instance_content/pdf/reader.html?file=read/${name}`)
+            _OUTPUT.push(`${PATH}/instance_content/pdf/read/${name}`)
+        })
+
+        // pdf customs : 
+        let applySdisHasLiseuseV2 = await sdisHasLiseuseV2()
+        const allCustomPDFContents = document.querySelectorAll('.custom-documents [data-content-type="pdf"]'); 
+        let listOfCustomPdf = []; 
+        for (let i = 0; i < allCustomPDFContents.length; i++) {
+            let urlPath = allCustomPDFContents[i].href.split('#')[0]; 
+            if (listOfCustomPdf.indexOf(urlPath) === -1) {
+                listOfCustomPdf.push(urlPath); 
+            }
+        }
+        listOfCustomPdf.forEach(url => { 
+            let name = url.split('/')[url.split('/').length-1]
+            if (applySdisHasLiseuseV2) {
+                _OUTPUT.push(`${PATH}/liseuse2/${name}`); 
+                _OUTPUT.push(`${PATH}/instance_content/web/viewer.html?file=read/${name}`); 
+                _OUTPUT.push(`${PATH}/instance_content/web/read/${name}`); 
+            } else {
+                _OUTPUT.push(`${PATH}/liseuse/${name}`) 
+                _OUTPUT.push(`${PATH}/instance_content/pdf/reader.html?file=read/${name}`)
+                _OUTPUT.push(`${PATH}/instance_content/pdf/read/${name}`)
+            }
+        })
+
+
+        // ssuap legacy : 
+        const allHTMLContents = document.querySelectorAll('[data-content-type="html"]'); 
+        let listOfPagesUnique = []; 
+        for (let i = 0; i < allHTMLContents.length; i++) { 
+            let urlPath = allHTMLContents[i].href.split('#')[0]; //remove duplicate URL by hash
+            if (listOfPagesUnique.indexOf(urlPath) === -1) {
+                listOfPagesUnique.push(urlPath); 
+            }
+        }
+        listOfPagesUnique.forEach(url => {
+            _OUTPUT.push(url)
+            let name = url.split('/')[url.split('/').length-1]
+            _OUTPUT.push(`${PATH}/instance_content/html/${name}.html`)
+            _OUTPUT.push(`${PATH}/instance_content/html/${name}_sommaire.html`)
+        })
+
+        if (allHTMLContents.length > 0) {
+            //other ressources legacy (img + css + fonts + scripts) : 
+            let res = await fetch(`${PATH}/instance_assets/data/ssuap-requests.json`); 
+            let listOfOtherRessources = await res.json(); 
+            listOfOtherRessources.forEach(item => {
+                _OUTPUT.push(item)
+            })
+        }
+
+
+        // nouveau SSUAP 2026+ standalone 
+        const standalonesSsuap = document.querySelectorAll('[data-content-type="ssuap"]')
+        for (let elt of standalonesSsuap) {
+            _OUTPUT.push(elt.href)
+            let res = await fetch(elt.dataset.offlineUrl)
+            let json = await res.json()
+            _OUTPUT.push(...json.urls)
+        }
+
+        // filtre local: 
+        let excluded_urls = [".htaccess", "locker.php"]
+        _OUTPUT = _OUTPUT.filter(item => {
+            // on garde l'item seulement s'il NE contient AUCUN des patterns exclus
+            return !excluded_urls.some(ex => item.includes(ex));
+        })
+
+        // Force des adresses relatives : 
+        _OUTPUT = _OUTPUT.map(url => {
+            try {
+                return new URL(url).pathname
+            } catch (e) {
+                return url
+            }
+        })
+
+        // Possibilité : supprimer les URL qui ne sont pas cachables (404, etc) 
+        // PBM : trop long et trop gourmand !
+        // const validUrls = [];
+        // for (let url of _OUTPUT) {
+        //     let res = await fetch(url, {method: 'HEAD', redirect: "follow"})
+        //     console.log(res.status)
+        //     if (res.status === 200) {
+        //         validUrls.push(url)
+        //     }
+        // }
+        
+        /** dedupliquer les valeurs */
+        _OUTPUT = [...new Set(_OUTPUT)]
+
+        return _OUTPUT        
+    }
+
+
+    async function calculateSizeOfCacheContent() {
+        let listOfRequests = await getAllCacheableRequests()
+        return listOfRequests.length 
+    }
+
+
+    async function addAllContentsInCache() {
+        let listOfRequests = await getAllCacheableRequests()
+        console.log('list to download :: ', listOfRequests)
+
+        const cacheName = CACHE_NAME + "_" + CACHE_HASH; 
+
+        let result = await cacheMany(listOfRequests, cacheName, {
+            concurrency: 6,   // 4-8 en général safe
+            spacingMs: 150,   // 100–300ms = lissage léger
+            maxRetries: 3,
+        });
+        
+        return result
+    }
+
+</script>
+<script> // Handle caching static content
+    if (window.location.pathname === PATH + '/sommaire') { 
+        addToCache('./connexion', CACHE_NAME)
+        addToCache('./', CACHE_NAME)
+        addToCache('./sommaire', CACHE_NAME)
+        addToCache('./aide', CACHE_NAME)
+        up

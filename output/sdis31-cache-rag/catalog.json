@@ -1,0 +1,65 @@
+[
+  {
+    "url": "https://spf-editions.fr/sdis-31/config.js",
+    "kind": "js",
+    "source_file": "/Users/tael/Library/Application Support/Google/Chrome/Default/Service Worker/CacheStorage/245766fe1b358bb2bd22b4a10a93eb44f45b061d/814a9640-4d77-4ac7-b54e-cf2895d5dea1/d2c9dfa2f283ac08_0",
+    "output_file": "/Users/tael/Documents/FireTechDev/SECIA/output/sdis31-cache-rag/sdis-31/config.js",
+    "size": 163
+  },
+  {
+    "url": "https://spf-editions.fr/sdis-31/instance_content/html/SUAP_2022_tome_1_TH_web.html",
+    "kind": "html",
+    "source_file": "/Users/tael/Library/Application Support/Google/Chrome/Default/Service Worker/CacheStorage/245766fe1b358bb2bd22b4a10a93eb44f45b061d/e0673282-89e0-41a3-bebb-0c196250e07a/cf97ad1946320c07_0",
+    "output_file": "/Users/tael/Documents/FireTechDev/SECIA/output/sdis31-cache-rag/sdis-31/instance_content/html/SUAP_2022_tome_1_TH_web.html",
+    "size": 1795162
+  },
+  {
+    "url": "https://spf-editions.fr/sdis-31/instance_content/html/SUAP_2022_tome_1_TH_web_sommaire.html",
+    "kind": "html",
+    "source_file": "/Users/tael/Library/Application Support/Google/Chrome/Default/Service Worker/CacheStorage/245766fe1b358bb2bd22b4a10a93eb44f45b061d/e0673282-89e0-41a3-bebb-0c196250e07a/6bb7c6aba4619a5c_0",
+    "output_file": "/Users/tael/Documents/FireTechDev/SECIA/output/sdis31-cache-rag/sdis-31/instance_content/html/SUAP_2022_tome_1_TH_web_sommaire.html",
+    "size": 144086
+  },
+  {
+    "url": "https://spf-editions.fr/sdis-31/instance_content/html/SUAP_2022_tome_2_FT_web.html",
+    "kind": "html",
+    "source_file": "/Users/tael/Library/Application Support/Google/Chrome/Default/Service Worker/CacheStorage/245766fe1b358bb2bd22b4a10a93eb44f45b061d/e0673282-89e0-41a3-bebb-0c196250e07a/d1437540d2acb704_0",
+    "output_file": "/Users/tael/Documents/FireTechDev/SECIA/output/sdis31-cache-rag/sdis-31/instance_content/html/SUAP_2022_tome_2_FT_web.html",
+    "size": 956684
+  },
+  {
+    "url": "https://spf-editions.fr/sdis-31/instance_content/html/SUAP_2022_tome_2_FT_web_sommaire.html",
+    "kind": "html",
+    "source_file": "/Users/tael/Library/Application Support/Google/Chrome/Default/Service Worker/CacheStorage/245766fe1b358bb2bd22b4a10a93eb44f45b061d/e0673282-89e0-41a3-bebb-0c196250e07a/978e44ccff617519_0",
+    "output_file": "/Users/tael/Documents/FireTechDev/SECIA/output/sdis31-cache-rag/sdis-31/instance_content/html/SUAP_2022_tome_2_FT_web_sommaire.html",
+    "size": 150903
+  },
+  {
+    "url": "https://spf-editions.fr/sdis-31/livre/SUAP_2022_tome_1_TH_web",
+    "kind": "html",
+    "source_file": "/Users/tael/Library/Application Support/Google/Chrome/Default/Service Worker/CacheStorage/245766fe1b358bb2bd22b4a10a93eb44f45b061d/e0673282-89e0-41a3-bebb-0c196250e07a/70be0e66eb46b592_0",
+    "output_file": "/Users/tael/Documents/FireTechDev/SECIA/output/sdis31-cache-rag/sdis-31/livre/SUAP_2022_tome_1_TH_web.html",
+    "size": 20337
+  },
+  {
+    "url": "https://spf-editions.fr/sdis-31/livre/SUAP_2022_tome_2_FT_web",
+    "kind": "html",
+    "source_file": "/Users/tael/Library/Application Support/Google/Chrome/Default/Service Worker/CacheStorage/245766fe1b358bb2bd22b4a10a93eb44f45b061d/e0673282-89e0-41a3-bebb-0c196250e07a/cd110778950301c3_0",
+    "output_file": "/Users/tael/Documents/FireTechDev/SECIA/output/sdis31-cache-rag/sdis-31/livre/SUAP_2022_tome_2_FT_web.html",
+    "size": 20337
+  },
+  {
+    "url": "https://spf-editions.fr/sdis-31/manifest.webmanifest",
+    "kind": "json",
+    "source_file": "/Users/tael/Library/Application Support/Google/Chrome/Default/Service Worker/CacheStorage/245766fe1b358bb2bd22b4a10a93eb44f45b061d/814a9640-4d77-4ac7-b54e-cf2895d5dea1/7b41c30101d4671b_0",
+    "output_file": "/Users/tael/Documents/FireTechDev/SECIA/output/sdis31-cache-rag/sdis-31/manifest.webmanifest",
+    "size": 771
+  },
+  {
+    "url": "https://spf-editions.fr/sdis-31/version.js",
+    "kind": "js",
+    "source_file": "/Users/tael/Library/Application Support/Google/Chrome/Default/Service Worker/CacheStorage/245766fe1b358bb2bd22b4a10a93eb44f45b061d/814a9640-4d77-4ac7-b54e-cf2895d5dea1/18645c035f61ac2b_0",
+    "output_file": "/Users/tael/Documents/FireTechDev/SECIA/output/sdis31-cache-rag/sdis-31/version.js",
+    "size": 36
+  }
+]

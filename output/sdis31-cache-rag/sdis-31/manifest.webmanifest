@@ -1,0 +1,27 @@
+{
+    "short_name": "SDIS 31",
+    "name": "SDIS 31",
+    "full_name": "Application SSUAP SDIS 31",
+    "theme_color": "#fff",
+    "background_color": "#fff",
+    "display": "standalone",
+    "scope": "/sdis-31",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "instance_assets/logo-512.png",
+            "type": "image/png",
+            "sizes": "512x512",
+            "purpose": "any maskable"
+        }
+    ],
+    "start_url": "./",
+    "last_password_change": "2023-01-01 00:00",
+    "custom_documents_activated": true,
+    "max_length_total_custom_documents": 104857600,
+    "custom_homepage_activated": true,
+    "access_for_all_email": false,
+    "connexion_by_link": false,
+    "version_ssuap": "2022",
+    "analytics_activated": true
+}

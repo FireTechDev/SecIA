@@ -1,0 +1,2609 @@
+<!-- <!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SUAP - Fiches techniques</title>
+<link href="/ssuap/ressources/css/style_FT.css" rel="stylesheet" type="text/css" />
+<link href="/ssuap/ressources/css/style_recherche.css" rel="stylesheet" type="text/css" />
+<script src="/ssuap/ressources/script/script-modules-global.js"></script>
+<script src="/ssuap/ressources/script/script-suap.js"></script>
+<script src="/ssuap/ressources/search/search.js"></script>
+<link rel="stylesheet" href="/ssuap/ressources/search/searchstyle.css" type="text/css" />
+</head>
+<body> -->
+<!-- doctype temporaire -->
+
+<!-- ////////////////////////////////////////////////////////
+	//                                                    //
+	// SUAP - personalisé SDIS-31                         //
+	//                                                    //
+	//////////////////////////////////////////////////////// -->
+
+
+<a href="../utilisation#interface=html&section=thechnique" class="guide-link_in-sommaire">Guide d'utilisation</a>
+
+<!-- <div id="SUAP-sommaire-FT" class="sommaire-FT" onclick="checkfiltredetsommaire()"> -->
+<div id="SUAP-sommaire-FT" class="sommaire-FT" >
+
+
+    <div class="entete-sommaire-flt">
+        <div id="image-flt-som-prompt" class="flt-som-prompt tag-sommaire-FT unshow"><img loading="lazy"  src="/ssuap/ressources/images_FT/tag-prompt-secours-v1.svg" alt="" /></div>
+        <div id="image-flt-som-vsav"   class="flt-som-vsav tag-sommaire-FT unshow"><img loading="lazy" src="/ssuap/ressources/images_FT/tag-equipier-vsav-v1.svg" alt="" /></div>
+        <div id="image-flt-som-appro"  class="flt-som-appro tag-sommaire-FT unshow"><img loading="lazy"  src="/ssuap/ressources/images_FT/tag-approfondissement-v1" alt="" /></div>
+        <div id="image-flt-som-chef-a" class="flt-som-chef-a tag-sommaire-FT unshow"><img loading="lazy"   src="/ssuap/ressources/images_FT/tag-chef-d-agres-v1" alt="" /></div>
+        <p class="sommaire-titre-top-FT">Sommaire SUAP</p>
+        </div>
+
+        <div class="bloc-btn-swtch">
+            <div id="btn-swtch-TH" class="bt-TH-FT bt-TH-FT-incanive" onclick="switchTH()">Théorie</div>
+            <div id="btn-swtch-FT" class="bt-TH-FT" onclick="switchFT()">Fiches Techniques</div>
+        </div>
+
+<!-- bloc TH -->
+<div class="bloc-TH unshow">
+
+    <div id="open-som-1" class="som-1-chap-TH" onclick="tier2open('bloc-som-1')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;1</p>
+        <p class="som-bloc-txt-TH">Principes fondamentaux</p>
+    </div>
+
+    <div id="bloc-som-1" class="unshow">
+
+       <!--  <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-1" class="det-sommaire">
+        <p class="som-2-det-txt-TH">1. Sommaire détaillé</p>
+        </a> -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-1-1">
+            <p class="som-2-prompt-txt-TH">1.1 Organisation des secours en France</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-1-2">
+            <p class="som-2-prompt-txt-TH">1.2 Les principes de base du secours d'urgence aux personnes</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-1-3">
+            <p class="som-2-prompt-txt-TH">1.3 Contexte et enjeux de l'action de secours</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-1-4">
+            <p class="som-2-prompt-txt-TH">1.4 L'attitude et le comportement du sapeur-pompier</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-1-5">
+            <p class="som-2-prompt-txt-TH">1.5 L'intervention pour secours d'urgence aux personnes</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-1-6">
+            <p class="som-2-chef-a-txt-TH">1.6 Dispositions particulières</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-1-7">
+            <p class="som-2-prompt-txt-TH">1.7 Préservation du potentiel mental du sapeur-pompier</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-1-1">
+            <p class="som-2-chef-a-txt-TH">Procédure 1.1&nbsp;: devenir de la personne majeure et responsable</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-1-2">
+            <p class="som-2-chef-a-txt-TH">Procédure 1.2&nbsp;: prise en charge d'une victime sans son consentement</p>
+        </a>
+    </div>
+
+    <div id="open-som-2" class="som-1-chap-TH" onclick="tier2open('bloc-som-2')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;2</p>
+        <p class="som-bloc-txt-TH">Anatomie - Physiologie</p>
+    </div>
+
+    <div id="bloc-som-2" class="unshow">
+       <!--  <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-2" class="det-sommaire">
+            <p class="som-2-det-txt-TH">2. Sommaire détaillé</p>
+        </a> -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-2-1">
+            <p class="som-2-prompt-txt-TH">2.1 Organisation générale du corps humain</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-2-2">
+            <p class="som-2-appro-txt-TH">2.2 Anatomie et physiologie du système locomoteur</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-2-3">
+            <p class="som-2-vsav-txt-TH">2.3 Anatomie et physiologie du système respiratoire</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-2-4">
+            <p class="som-2-vsav-txt-TH">2.4 Anatomie et physiologie du système circulatoire</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-2-5">
+            <p class="som-2-vsav-txt-TH">2.5 Anatomie et physiologie du système nerveux</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-2-6">
+            <p class="som-2-vsav-txt-TH">2.6 Anatomie et physiologie des autres systèmes</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-2-7">
+            <p class="som-2-appro-txt-TH">2.7 Planches anatomiques</p>
+        </a>
+    </div>
+
+    <div id="open-som-3" class="som-1-chap-TH" onclick="tier2open('bloc-som-3')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;3</p>
+        <p class="som-bloc-txt-TH">Sémiologie</p>
+    </div>
+
+    <div id="bloc-som-3" class="unshow">
+       <!--  <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-3" class="det-sommaire">
+            <p class="som-2-det-txt-TH">3. Sommaire détaillé</p>
+        </a>
+ -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-3-0">
+            <p class="som-2-prompt-txt-TH">3.0 Sémiologie</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-3-1">
+            <p class="som-2-prompt-txt-TH">3.1 Sémiologie des signes respiratoires</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-3-2">
+            <p class="som-2-prompt-txt-TH">3.2 Sémiologie des signes circulatoires</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-3-3">
+            <p class="som-2-prompt-txt-TH">3.3 Sémiologie des signes neurologiques</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-3-4">
+            <p class="som-2-vsav-txt-TH">3.4 Analyse de la plainte</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-3-5">
+            <p class="som-2-vsav-txt-TH">3.5 Température</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-3-1">
+            <p class="som-2-prompt-txt-TH">Tableau 3.1&nbsp;: synthèse de la sémiologie des différentes fonctions</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-3-2">
+            <p class="som-2-prompt-txt-TH">Tableau 3.2&nbsp;: signes de gravité des différentes fonctions</p>
+        </a>
+    </div>
+
+    <div id="open-som-4" class="som-1-chap-TH" onclick="tier2open('bloc-som-4')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;4</p>
+        <p class="som-bloc-txt-TH">Bilans</p>
+    </div>
+
+    <div id="bloc-som-4" class="unshow">
+        <!-- <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-4" class="det-sommaire">
+            <p class="som-2-det-txt-TH">4. Sommaire détaillé</p>
+        </a> -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-4-1">
+            <p class="som-2-prompt-txt-TH">4.1 Généralités</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-4-2">
+            <p class="som-2-prompt-txt-TH">4.2 Bilan circonstanciel</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-4-3">
+            <p class="som-2-prompt-txt-TH">4.3 Bilan primaire</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-4-4">
+            <p class="som-2-vsav-txt-TH">4.4 Bilan secondaire</p>
+        </a>
+
+        <a href="SUAP_2022_tome_1_TH_web#chap-4-4">
+            <p class="som-3-vsav-txt-TH">1. Généralités</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-4-4">
+            <p class="som-3-vsav-txt-TH">2. Mesure des constantes</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-4-4">
+            <p class="som-3-vsav-txt-TH">3. Interrogatoire (SAMPLER)</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-4-4">
+            <p class="som-3-vsav-txt-TH">4. Examen complet de la tête aux pieds</p>
+        </a>
+
+        <a href="SUAP_2022_tome_1_TH_web#chap-4-5">
+            <p class="som-2-prompt-txt-TH">4.5 Surveillance</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-4-6">
+            <p class="som-2-chef-a-txt-TH">4.6 Transmission du bilan</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-4-7">
+            <p class="som-2-chef-a-txt-TH">4.7 Préparation à la (para)médicalisation</p>
+        </a>
+
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-4-1">
+            <p class="som-2-prompt-txt-TH">Procédure 4.1&nbsp;: bilan circonstanciel</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-4-2">
+            <p class="som-2-prompt-txt-TH">Procédure 4.2&nbsp;: bilan primaire, évaluation de la criticité</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-4-3">
+            <p class="som-2-vsav-txt-TH">Procédure 4.3&nbsp;: bilan secondaire</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-4-4">
+            <p class="som-2-prompt-txt-TH">Procédure 4.4&nbsp;: récapitulatif du bilan</p>
+        </a>
+    </div>
+
+
+    <div id="open-som-5" class="som-1-chap-TH" onclick="tier2open('bloc-som-5')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;5</p>
+        <p class="som-bloc-txt-TH">Troubles et détresses respiratoires</p>
+    </div>
+
+    <div id="bloc-som-5" class="unshow">
+       <!--  <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-5" class="det-sommaire">
+            <p class="som-2-det-txt-TH">5. Sommaire détaillé</p>
+        </a>  -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-5-1">
+            <p class="som-2-prompt-txt-TH">5.1 Généralités</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-5-2">
+            <p class="som-2-prompt-txt-TH">5.2 L'obstruction brutale des voies aériennes par un corps étranger</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-5-3">
+            <p class="som-2-appro-txt-TH">5.3 L'arrêt respiratoire</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-5-4">
+            <p class="som-2-chef-a-txt-TH">5.4 Les principales pathologies respiratoires</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-5-1">
+            <p class="som-2-prompt-txt-TH">Procédure 5.1&nbsp;: prise en charge d'une victime présentant une obstruction brutale des voies aériennes</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-5-2">
+            <p class="som-2-appro-txt-TH">Procédure 5.2&nbsp;: prise en charge d'une victime présentant un arrêt respiratoire</p>
+        </a>
+    </div>
+
+    <div id="open-som-6" class="som-1-chap-TH" onclick="tier2open('bloc-som-6')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;6</p>
+        <p class="som-bloc-txt-TH">Troubles et détresses circulatoires</p>
+    </div>
+
+    <div id="bloc-som-6" class="unshow">
+       <!--  <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-6" class="det-sommaire">
+            <p class="som-2-det-txt-TH">6. Sommaire détaillé</p>
+        </a>  -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-6-1">
+            <p class="som-2-prompt-txt-TH">6.1 Généralités</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-6-2">
+            <p class="som-2-prompt-txt-TH">6.2 L'arrêt cardiaque</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-6-3">
+            <p class="som-2-prompt-txt-TH">6.3 Les hémorragies</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-6-4">
+            <p class="som-2-chef-a-txt-TH">6.4 Les principales pathologies circulatoires</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-6-1">
+            <p class="som-2-prompt-txt-TH">Procédure 6.1&nbsp;: prise en charge d'une victime présentant un arrêt cardiaque</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-6-2">
+            <p class="som-2-prompt-txt-TH">Procédure 6.2&nbsp;: prise en charge d'une victime présentant une hémorragie externe (sauf thoracique et abdominale)</p>
+        </a>
+    </div>
+
+
+    <div id="open-som-7" class="som-1-chap-TH" onclick="tier2open('bloc-som-7')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;7</p>
+        <p class="som-bloc-txt-TH">Troubles et détresses neurologiques</p>
+    </div>
+
+    <div id="bloc-som-7" class="unshow">
+        <!-- <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-7" class="det-sommaire">
+            <p class="som-2-det-txt-TH">7. Sommaire détaillé</p>
+        </a>  -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-7-1">
+            <p class="som-2-prompt-txt-TH">7.1 Généralités</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-7-2">
+            <p class="som-2-chef-a-txt-TH">7.2 Les pertes de connaissance brèves ou syncopes</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-7-3">
+            <p class="som-2-vsav-txt-TH">7.3 Les pertes de connaissance prolongées ou comas</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-7-4">
+            <p class="som-2-chef-a-txt-TH">7.4 Les principales pathologies neurologiques</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-7-1">
+            <p class="som-2-prompt-txt-TH">Procédure 7.1&nbsp;: prise en charge d'une victime inconsciente</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-7-2">
+            <p class="som-2-prompt-txt-TH">Procédure 7.2&nbsp;: prise en charge d'une victime inconsciente qui vomit</p>
+        </a>
+    </div>
+
+    <div id="open-som-8" class="som-1-chap-TH" onclick="tier2open('bloc-som-8')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;8</p>
+        <p class="som-bloc-txt-TH">Maladies infectieuses et transmissibles</p>
+    </div>
+
+    <div id="bloc-som-8" class="unshow">
+        <!-- <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-8" class="det-sommaire">
+            <p class="som-2-det-txt-TH">8. Sommaire détaillé</p>
+        </a>  -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-8-1">
+            <p class="som-2-prompt-txt-TH">8.1 Généralités</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-8-2">
+            <p class="som-2-vsav-txt-TH">8.2 Les maladies transmises par le sang et les liquides biologiques</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-8-3">
+            <p class="som-2-prompt-txt-TH">8.3 Les maladies transmises par les voies respiratoires</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-8-4">
+            <p class="som-2-vsav-txt-TH">8.4 Les autres maladies contagieuses</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-8-5">
+            <p class="som-2-appro-txt-TH">8.5 Les maladies infectieuses non contagieuses</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-8-6">
+            <p class="som-2-vsav-txt-TH">8.6 Le risque biologique exceptionnel</p>
+        </a>
+    </div>
+
+
+    <div id="open-som-9" class="som-1-chap-TH" onclick="tier2open('bloc-som-9')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;9</p>
+        <p class="som-bloc-txt-TH">Pathologies diverses</p>
+    </div>
+
+    <div id="bloc-som-9" class="unshow">
+        <!-- <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-9" class="det-sommaire">
+            <p class="som-2-det-txt-TH">9. Sommaire détaillé</p>
+        </a>  -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-9-1">
+            <p class="som-2-vsav-txt-TH">9.1 Les malaises</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-9-2">
+            <p class="som-2-vsav-txt-TH">9.2 Douleur thoracique</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-9-3">
+            <p class="som-2-chef-a-txt-TH">9.3 La spasmophilie et la tétanie</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-9-4">
+            <p class="som-2-vsav-txt-TH">9.4 Le diabète et l'hypoglycémie</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-9-5">
+            <p class="som-2-vsav-txt-TH">9.5 Les allergies</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-9-6">
+            <p class="som-2-appro-txt-TH">9.6 Les pathologies digestives</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-9-7">
+            <p class="som-2-appro-txt-TH">9.7 Les pathologies urinaires</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-9-8">
+            <p class="som-2-appro-txt-TH">9.8 La drépanocytose</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-9-10">
+            <p class="som-2-chef-a-txt-TH">9.10 Obésité</p>
+        </a>
+    </div>
+
+    <div id="open-som-10" class="som-1-chap-TH" onclick="tier2open('bloc-som-10')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;10</p>
+        <p class="som-bloc-txt-TH">La victime en état de crise</p>
+    </div>
+
+    <div id="bloc-som-10" class="unshow">
+        <!-- <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-10" class="det-sommaire">
+            <p class="som-2-det-txt-TH">10. Sommaire détaillé</p>
+        </a>   -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-10-1">
+            <p class="som-2-vsav-txt-TH">10.1 État de crise</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-10-2">
+            <p class="som-2-prompt-txt-TH">10.2 Prise en charge d'une victime en état de crise</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-10-3">
+            <p class="som-2-prompt-txt-TH">10.3 Contextes particuliers</p>
+        </a>
+    </div>
+
+
+    <div id="open-som-11" class="som-1-chap-TH" onclick="tier2open('bloc-som-11')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;11</p>
+        <p class="som-bloc-txt-TH">Intoxications</p>
+    </div>
+
+    <div id="bloc-som-11" class="unshow">
+        <!-- <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-11" class="det-sommaire">
+            <p class="som-2-det-txt-TH">11. Sommaire détaillé</p>
+        </a>  -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-11-1">
+            <p class="som-2-vsav-txt-TH">11.1 Généralités</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-11-2">
+            <p class="som-2-chef-a-txt-TH">11.2 Les intoxications médicamenteuses</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-11-3">
+            <p class="som-2-chef-a-txt-TH">11.3 Les intoxications par produits domestiques</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-11-4">
+            <p class="som-2-chef-a-txt-TH">11.4 Intoxications par produits stupéfiants</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-11-5">
+            <p class="som-2-vsav-txt-TH">11.5 L'intoxication éthylique</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-11-6">
+            <p class="som-2-vsav-txt-TH">11.6 L'intoxication au monoxyde de carbone</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-11-7">
+            <p class="som-2-chef-a-txt-TH">11.7 L'intoxication par les fumées d'incendie</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-11-8">
+            <p class="som-2-chef-a-txt-TH">11.8 L'intoxication par toxiques de guerre</p>
+        </a>
+    </div>
+
+    <div id="open-som-12" class="som-1-chap-TH" onclick="tier2open('bloc-som-12')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;12</p>
+        <p class="som-bloc-txt-TH">Atteintes liées aux circonstances</p>
+    </div>
+
+    <div id="bloc-som-12" class="unshow">
+       <!--  <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-12" class="det-sommaire">
+            <p class="som-2-det-txt-TH">12. Sommaire détaillé</p>
+        </a> -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-12-1">
+            <p class="som-2-chef-a-txt-TH">12.1 Les accidents dus au froid</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-12-2">
+            <p class="som-2-chef-a-txt-TH">12.2 Les expositions prolongées à la chaleur</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-12-3">
+            <p class="som-2-chef-a-txt-TH">12.3 Les morsures et les piqûres</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-12-4">
+            <p class="som-2-chef-a-txt-TH">12.4 Les victimes soumises à une explosion</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-12-5">
+            <p class="som-2-chef-a-txt-TH">12.5 Les compressions traumatiques des membres</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-12-6">
+            <p class="som-2-chef-a-txt-TH">12.6 Les pendaisons et les strangulations</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-12-7">
+            <p class="som-2-prompt-txt-TH">12.7 Syndrome de suspension</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-12-8">
+            <p class="som-2-chef-a-txt-TH">12.8 Les accidents électriques</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-12-9">
+            <p class="som-2-chef-a-txt-TH">12.9 La noyade</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-12-10">
+            <p class="som-2-appro-txt-TH">12.10 Les accidents de plongée</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-12-11">
+            <p class="som-2-chef-a-txt-TH">12.11 Les accidents liés à la foudre</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-12-12">
+            <p class="som-2-chef-a-txt-TH">12.12 Les accidents liés aux avalanches</p>
+            </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-12-1">
+            <p class="som-2-chef-a-txt-TH">Procédure 12.1&nbsp;: prise en charge d'une victime présentant une compression traumatique de membre</p>
+            </a>
+        </div>
+
+        <div id="open-som-13" class="som-1-chap-TH" onclick="tier2open('bloc-som-13')">
+            <p class="som-bloc-num-TH">Chap.&nbsp;13</p>
+            <p class="som-bloc-txt-TH">Atteintes de la peau</p>
+        </div>
+
+    <div id="bloc-som-13" class="unshow">
+        <!-- <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-13" class="det-sommaire">
+            <p class="som-2-det-txt-TH">13. Sommaire détaillé</p>
+        </a> -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-13-1">
+            <p class="som-2-prompt-txt-TH">13.1 Les plaies</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-13-2">
+            <p class="som-2-prompt-txt-TH">13.2 Les brûlures</p>
+        </a>
+    </div>
+
+    <div id="open-som-14" class="som-1-chap-TH" onclick="tier2open('bloc-som-14')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;14</p>
+        <p class="som-bloc-txt-TH">Grossesse, accouchement et nouveau-né</p>
+    </div>
+
+    <div id="bloc-som-14" class="unshow">
+       <!--  <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-14" class="det-sommaire">
+            <p class="som-2-det-txt-TH">14. Sommaire détaillé</p>
+        </a> -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-14-1">
+            <p class="som-2-prompt-txt-TH">14.1 Généralités</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-14-2">
+            <p class="som-2-chef-a-txt-TH">14.2 La grossesse et ses pathologies</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-14-3">
+            <p class="som-2-prompt-txt-TH">14.3 L'accouchement et ses complications</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-14-4">
+            <p class="som-2-prompt-txt-TH">14.4 La prise en charge du nouveau-né à la naissance</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-14-1">
+            <p class="som-2-prompt-txt-TH">Procédure 14.1&nbsp;: prise en charge d'une parturiente</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-14-2">
+            <p class="som-2-prompt-txt-TH">Procédure 14.2&nbsp;: prise en charge du nouveau-né à la naissance</p>
+            </a>
+        </div>
+
+
+    <div id="open-som-15" class="som-1-chap-TH" onclick="tier2open('bloc-som-15')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;15</p>
+        <p class="som-bloc-txt-TH">Traumatologie</p>
+    </div>
+
+    <div id="bloc-som-15" class="unshow">
+        <!-- <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-15" class="det-sommaire">
+            <p class="som-2-det-txt-TH">15. Sommaire détaillé</p>
+        </a> -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-15-1">
+            <p class="som-2-prompt-txt-TH">15.1 Généralités</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-15-2">
+            <p class="som-2-prompt-txt-TH">15.2 Les traumatismes des membres</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-15-3">
+            <p class="som-2-prompt-txt-TH">15.3 Les traumatismes de la tête</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-15-4">
+            <p class="som-2-prompt-txt-TH">15.4 Les traumatismes du rachis</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-15-5">
+            <p class="som-2-prompt-txt-TH">15.5 Les traumatismes thoraciques</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-15-6">
+            <p class="som-2-prompt-txt-TH">15.6 Les traumatismes abdominaux</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-15-7">
+            <p class="som-2-prompt-txt-TH">15.7 Les traumatismes du bassin</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-15-8">
+            <p class="som-2-chef-a-txt-TH">15.8 Le traumatisé sévère</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-15-9">
+            <p class="som-2-prompt-txt-TH">15.9 L'amputation</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-15-1">
+            <p class="som-2-prompt-txt-TH">Procédure 15.1&nbsp;: prise en charge d'une victime traumatisée du rachis</p>
+        </a>
+    </div>
+
+
+    <div id="open-som-16" class="som-1-chap-TH" onclick="tier2open('bloc-som-16')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;16</p>
+        <p class="som-bloc-txt-TH">Secours routier</p>
+    </div>
+
+    <div id="bloc-som-16" class="unshow">
+        <!-- <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-16" class="det-sommaire">
+            <p class="som-2-det-txt-TH">16. Sommaire détaillé</p>
+        </a> -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-16-1">
+            <p class="som-2-prompt-txt-TH">16.1 Généralités</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-16-2">
+            <p class="som-2-prompt-txt-TH">16.2 Les sécurités passives et leurs risques</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-16-3">
+            <p class="som-2-prompt-txt-TH">16.3 Conduite à tenir en secours routier</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-16-1">
+            <p class="som-2-vsav-txt-TH">Procédure 16.1&nbsp;: prise en charge d'une victime traumatisée dans un véhicule</p>
+        </a>
+    </div>
+
+    <div id="open-som-17" class="som-1-chap-TH" onclick="tier2open('bloc-som-17')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;17</p>
+        <p class="som-bloc-txt-TH">Immobilisation, relevage et transport</p>
+    </div>
+
+    <div id="bloc-som-17" class="unshow">
+        <!-- <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-17" class="det-sommaire">
+            <p class="som-2-det-txt-TH">17. Sommaire détaillé</p>
+        </a> -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-17-1">
+            <p class="som-2-prompt-txt-TH">17.1 Les immobilisations</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-17-2">
+            <p class="som-2-prompt-txt-TH">17.2 Les relevages</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-17-3">
+            <p class="som-2-vsav-txt-TH">17.3 Le brancardage et le transport</p>
+        </a>
+    </div>
+
+    <div id="open-som-18" class="som-1-chap-TH" onclick="tier2open('bloc-som-18')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;18</p>
+        <p class="som-bloc-txt-TH">Hygiène et asepsie</p>
+    </div>
+
+    <div id="bloc-som-18" class="unshow">
+       <!--  <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-18" class="det-sommaire">
+            <p class="som-2-det-txt-TH">18. Sommaire détaillé</p>
+        </a> -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-18-1">
+            <p class="som-2-prompt-txt-TH">18.1 Généralités</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-18-2">
+            <p class="som-2-prompt-txt-TH">18.2 Précautions limitant la transmission des infections</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-18-3">
+            <p class="som-2-prompt-txt-TH">18.3 Gestion des déchets</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-18-4">
+            <p class="som-2-prompt-txt-TH">18.4 Risque biologique et protection du personnel</p>
+        </a>
+    </div>
+
+    <div id="open-som-19" class="som-1-chap-TH" onclick="tier2open('bloc-som-19')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;19</p>
+        <p class="som-bloc-txt-TH">Situation à multiples victimes</p>
+    </div>
+
+    <div id="bloc-som-19" class="unshow">
+        <!-- <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-19" class="det-sommaire">
+            <p class="som-2-det-txt-TH">19. Sommaire détaillé</p>
+        </a> -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-19-1">
+            <p class="som-2-prompt-txt-TH">19.1 Généralités</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-19-2">
+            <p class="som-2-chef-a-txt-TH">19.2 Conduite à tenir</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-19-3">
+            <p class="som-2-chef-a-txt-TH">19.3 Situations particulières</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-p-19-1">
+            <p class="som-2-chef-a-txt-TH">Procédure 19.1&nbsp;: repérage selon la méthodologie START</p>
+        </a>
+    </div>
+
+    <div id="open-som-20" class="som-1-chap-TH" onclick="tier2open('bloc-som-20')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;20</p>
+        <p class="som-bloc-txt-TH">Spécificité de la prise en charge pédiatrique</p>
+    </div>
+
+    <div id="bloc-som-20" class="unshow">
+       <!--  <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-20" class="det-sommaire">
+            <p class="som-2-det-txt-TH">20. Sommaire détaillé</p>
+        </a> -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-20-1">
+            <p class="som-2-prompt-txt-TH">20.1 Généralités pédiatriques</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-20-2">
+            <p class="som-2-prompt-txt-TH">20.2 L'enfant</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-20-3">
+            <p class="som-2-prompt-txt-TH">20.3 Le bilan primaire pédiatrique</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-20-4">
+            <p class="som-2-prompt-txt-TH">20.4 Le bilan secondaire pédiatrique</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-20-5">
+            <p class="som-2-chef-a-txt-TH">20.5 Les pathologies</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-20-6">
+            <p class="som-2-chef-a-txt-TH">20.6 La suspicion de maltraitance</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-20-7">
+            <p class="som-2-appro-txt-TH">20.7 Les traumatismes</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-20-8">
+            <p class="som-2-vsav-txt-TH">20.8 Transport et déplacement</p>
+        </a>
+    </div>
+
+
+    <div id="open-som-21" class="som-1-chap-TH" onclick="tier2open('bloc-som-21')">
+        <p class="som-bloc-num-TH">Chap.&nbsp;21</p>
+        <p class="som-bloc-txt-TH">Spécificité de la prise en charge de la personne âgée</p>
+    </div>
+
+    <div id="bloc-som-21" class="unshow">
+       <!--  <a href="SUAP_2022_tome_1_TH_web#sommaire-chap-21" class="det-sommaire">
+            <p class="som-2-det-txt-TH">21. Sommaire détaillé</p>
+        </a> -->
+        <a href="SUAP_2022_tome_1_TH_web#chap-21-1">
+            <p class="som-2-chef-a-txt-TH">21.1 Généralités gériatriques</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-21-2">
+            <p class="som-2-appro-txt-TH">21.2 Les maladies dégénératives</p>
+        </a>
+        <a href="SUAP_2022_tome_1_TH_web#chap-21-3">
+            <p class="som-2-chef-a-txt-TH">21.3 Relevage de personne impotente</p>
+        </a>
+    </div>
+
+    <div id="open-som-20" class="som-1-chap-TH" onclick="tier2open('bloc-som-sd')">
+        <p class="som-bloc-num-TH">Sommaire détaillé général</p>
+    </div>
+
+    <div id="bloc-som-sd" class="unshow">
+
+        <div class="som-sep-chap-th">1 - Principes fondamentaux</div>
+
+        <a href="SUAP_2022_tome_1_TH_web#chap-1-1">
+            <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">1.1 Organisation des secours en France</p>
+
+                <p class="tdm-2-prompt-TH">1. Les étapes de la prise en charge d'une victime</p>
+                    <p class="tdm-3-prompt-TH">La sécurité</p>
+                    <p class="tdm-3-prompt-TH">L'alerte</p>
+                    <p class="tdm-3-prompt-TH">Les gestes de premiers secours</p>
+                    <p class="tdm-3-prompt-TH">La prise en charge par les sapeurs-pompiers</p>
+                    <p class="tdm-3-prompt-TH">La (para)médicalisation pré-hospitalière</p>
+                    <p class="tdm-3-prompt-TH">La prise en charge hospitalière</p>
+                <p class="tdm-2-prompt-TH">2. Les acteurs de la chaîne des secours et leurs rôles</p>
+                    <p class="tdm-3-prompt-TH">Le citoyen</p>
+                    <p class="tdm-3-prompt-TH">Les réserves communales de sécurité civile</p>
+                    <p class="tdm-3-prompt-TH">Les médecins libéraux et les entreprises de transport sanitaire agréées</p>
+                    <p class="tdm-3-prompt-TH">Les associations agréées de sécurité civile</p>
+                    <p class="tdm-3-prompt-TH">La gendarmerie, la police nationale et municipale</p>
+                    <p class="tdm-3-prompt-TH">Les sapeurs-pompiers civils et militaires</p>
+                    <p class="tdm-3-prompt-TH">Les services d'aide médicale urgente</p>
+                    <p class="tdm-3-prompt-TH">Les structures des urgences</p>
+                <p class="tdm-2-prompt-TH">3. Les dispositifs prévisionnels de secours</p>
+                <div class="tdm-closer-TH"></div>
+            </div>
+            </a>
+
+            <a href="SUAP_2022_tome_1_TH_web#chap-1-2">
+                <div class="tdm-bloc-TH">
+                    <p class="tdm-1-prompt-TH">1.2 Les principes de base du secours d'urgence aux personnes</p>
+                </div>
+            </a>
+
+            <a href="SUAP_2022_tome_1_TH_web#chap-1-3">
+                <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">1.3 Contexte et enjeux de l'action de secours</p>
+                    <p class="tdm-2-prompt-TH">1. Prise en compte de l'impact psychologique</p>
+                <div class="tdm-closer-TH"></div>
+            </div>
+            </a>
+
+            <a href="SUAP_2022_tome_1_TH_web#chap-1-4">
+                <div class="tdm-bloc-TH">
+                    <p class="tdm-1-prompt-TH">1.4  L'attitude et le comportement du sapeur-pompier</p>
+                        <p class="tdm-2-prompt-TH">1. Le comportement général du sapeur-pompier</p>
+                        <p class="tdm-2-prompt-TH">2. Le comportement au contact de la victime</p>
+                <div class="tdm-closer-TH"></div>
+            </div>
+            </a>
+
+            <a href="SUAP_2022_tome_1_TH_web#chap-1-5">
+                <div class="tdm-bloc-TH">
+                    <p class="tdm-1-prompt-TH">1.5 L'intervention pour secours d'urgence aux personnes</p>
+                        <p class="tdm-2-prompt-TH">1. À la prise de garde</p>
+                        <p class="tdm-2-prompt-TH">2. Lors du départ en intervention</p>
+                        <p class="tdm-2-prompt-TH">3. À l'arrivée sur les lieux de l'intervention</p>
+                        <p class="tdm-2-prompt-TH">4. Sur les lieux de l'intervention</p>
+                <p class="tdm-2-vsav-TH">5. Durant le transport</p>
+                <p class="tdm-2-vsav-TH">6. À l'arrivée à la structure d'accueil</p>
+                <p class="tdm-2-vsav-TH">7. De retour au centre de secours</p>
+                <div class="tdm-closer-TH"></div>
+            </div>
+            </a>
+
+            <a href="SUAP_2022_tome_1_TH_web#chap-1-6">
+                <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">1.6 Dispositions particulières</p>
+
+                <p class="tdm-2-chef-a-TH">1. Le refus de soins ou de transport</p>
+                    <p class="tdm-3-chef-a-TH">La décharge de responsabilité</p>
+                    <p class="tdm-3-chef-a-TH">Les soins psychiatriques sans consentement</p>
+                <p class="tdm-2-prompt-TH">2. Les personnes décédées</p>
+                    <p class="tdm-3-prompt-TH">Les cas de décès certains</p>
+                    <p class="tdm-3-prompt-TH">Le décès après réanimation</p>
+                    <p class="tdm-3-prompt-TH">Le décès sur la voie publique</p>
+                    <p class="tdm-3-prompt-TH">Les sapeurs-pompiers et le médico-légal&nbsp;: la scène de crime</p>
+                <p class="tdm-2-chef-a-TH">3. La prise en charge des mineur</p>
+                    <p class="tdm-3-chef-a-TH">Mineur refusant son transport</p>
+                    <p class="tdm-3-chef-a-TH">Parents refusant l'hospitalisation de leur enfant</p>
+                    <p class="tdm-3-chef-a-TH">Enfant maltraité</p>
+                    <p class="tdm-3-chef-a-TH">Mineur émancipé</p>
+                <p class="tdm-2-chef-a-TH">4. Maltraitance ou sévices envers la victime</p>
+                <div class="tdm-closer-TH"></div>
+            </div>
+            </a>
+
+            <a href="SUAP_2022_tome_1_TH_web#chap-1-7">
+                <div class="tdm-bloc-TH">
+                    <p class="tdm-1-prompt-TH">1.7 Préservation du potentiel mental du sapeur-pompier</p>
+                        <p class="tdm-2-prompt-TH">1. Les réactions immédiates de stress</p>
+                        <p class="tdm-2-prompt-TH">2. Les conséquences néfastes à long terme</p>
+
+                    <p class="tdm-3-prompt-TH">Les troubles psychotraumatiques</p>
+                    <p class="tdm-3-prompt-TH">Les phénomènes d'usure et d'épuisement</p>
+
+                        <p class="tdm-2-prompt-TH">3. Préservation et optimisation de l'opérationnalité mentale</p>
+
+                    <p class="tdm-3-prompt-TH">Augmenter le potentiel mental pour amortir les impacts psychologiques</p>
+                    <p class="tdm-3-prompt-TH">Détecter et réagir en fonction du niveau d'impact psychologique</p>
+
+                        <p class="tdm-2-prompt-TH">4. Le soutien psychologique&nbsp;: être évalué et soutenu</p>
+                <div class="tdm-closer-TH"></div>
+            </div>
+            </a>
+
+            <a href="SUAP_2022_tome_1_TH_web#chap-p-1-1">
+                <div class="tdm-bloc-TH">
+                    <p class="tdm-1-chef-a-TH">Procédure 1.1&nbsp;: devenir de la personne majeure et responsable</p>
+                </div>
+            </a>
+
+            <a href="SUAP_2022_tome_1_TH_web#chap-p-1-2">
+                <div class="tdm-bloc-TH">
+                    <p class="tdm-1-chef-a-TH">Procédure 1.2&nbsp;: prise en charge d'une victime sans son consentement</p>
+                </div>
+            </a>
+
+            <div class="som-sep-chap-th">2 - Anatomie physiologie</div>
+
+            <a href="SUAP_2022_tome_1_TH_web#chap-2-1">
+                <div class="tdm-bloc-TH">
+                    <p class="tdm-1-prompt-TH">2.1 Organisation générale du corps humain</p>
+                    <p class="tdm-2-prompt-TH">1. Les différents systèmes</p>
+                    <p class="tdm-2-prompt-TH">2. Description du corps humain</p>
+
+                        <p class="tdm-3-prompt-TH">La position anatomique de référence</p>
+                        <p class="tdm-3-prompt-TH">Les qualificatifs d'orientation</p>
+                        <p class="tdm-3-prompt-TH">Les différentes parties du corps</p>
+
+                    <p class="tdm-2-prompt-TH">3. L'appareil locomoteur</p>
+
+                        <p class="tdm-3-prompt-TH">Composantes principales</p>
+                        <p class="tdm-3-prompt-TH">Le squelette</p>
+
+                    <p class="tdm-2-prompt-TH">4. Les cavités</p>
+                    <p class="tdm-2-prompt-TH">5. Les trois fonctions vitales</p>
+
+                        <p class="tdm-3-prompt-TH">La fonction respiratoire</p>
+                        <p class="tdm-3-prompt-TH">La fonction circulatoire</p>
+                        <p class="tdm-3-prompt-TH">La fonction nerveuse</p>
+
+                    <p class="tdm-2-prompt-TH">6. L'interaction des fonctions vitales</p>
+                    <div class="tdm-closer-TH"></div>
+                </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-2-2">
+                <div class="tdm-bloc-TH">
+                    <p class="tdm-1-appro-TH">2.2 Anatomie et physiologie du système locomoteur</p>
+                    <p class="tdm-2-appro-TH">1. Généralités</p>
+
+                        <p class="tdm-3-appro-TH">Les os</p>
+                        <p class="tdm-3-appro-TH">Les articulations</p>
+                        <p class="tdm-3-appro-TH">Les muscles</p>
+
+                    <p class="tdm-2-appro-TH">2. Le squelette</p>
+
+                        <p class="tdm-3-appro-TH">La tête</p>
+                        <p class="tdm-3-appro-TH">La colonne vertébrale</p>
+                        <p class="tdm-3-appro-TH">La cage thoracique</p>
+                        <p class="tdm-3-appro-TH">Le bassin</p>
+                        <p class="tdm-3-appro-TH">Les membres supérieurs</p>
+                        <p class="tdm-3-appro-TH">Les membres inférieurs</p>
+
+                    <div class="tdm-closer-TH"></div>
+                </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-2-3">
+                <div class="tdm-bloc-TH">
+                    <p class="tdm-1-vsav-TH">2.3 Anatomie et physiologie du système respiratoire</p>
+                    <p class="tdm-2-vsav-TH">1. Généralités</p>
+                    <p class="tdm-2-vsav-TH">2. L'appareil respiratoire</p>
+
+                        <p class="tdm-3-vsav-TH">Les voies aériennes supérieures</p>
+                        <p class="tdm-3-vsav-TH">Les voies aériennes inférieures</p>
+                        <p class="tdm-3-vsav-TH">La cage thoracique et les muscles de la respiration</p>
+
+                    <p class="tdm-2-vsav-TH">3. L'oxygène et l'air ambiant</p>
+                    <p class="tdm-2-vsav-TH">4. Les échanges gazeux</p>
+                    <div class="tdm-closer-TH"></div>
+                </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-2-4">
+                <div class="tdm-bloc-TH">
+                    <p class="tdm-1-vsav-TH">2.4 Anatomie et physiologie du système circulatoire</p>
+                    <p class="tdm-2-vsav-TH">1. Généralités</p>
+                    <p class="tdm-2-vsav-TH">2. Le cœur</p>
+                        <p class="tdm-3-vsav-TH">Généralités</p>
+                        <p class="tdm-3-vsav-TH">Les enveloppes cardiaques</p>
+                        <p class="tdm-3-vsav-TH">La structure interne du cœur</p>
+                        <p class="tdm-3-vsav-TH">La vascularisation du cœur</p>
+                        <p class="tdm-3-vsav-TH">La contraction cardiaque</p>
+                        <p class="tdm-3-appro-TH">La double commande du cœur</p>
+                    <p class="tdm-2-vsav-TH">3. La circulation</p>
+                        <p class="tdm-3-vsav-TH">Les vaisseaux sanguins</p>
+                        <p class="tdm-3-vsav-TH">Le sang</p>
+                    <div class="tdm-closer-TH"></div>
+                </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-2-5">
+                    <div class="tdm-bloc-TH">
+                    <p class="tdm-1-vsav-TH">2.5 Anatomie et physiologie du système nerveux</p>
+                    <p class="tdm-2-vsav-TH">1. Généralités</p>
+                        <p class="tdm-3-vsav-TH">Le système nerveux central</p>
+                        <p class="tdm-3-vsav-TH">Le système nerveux périphérique</p>
+                    <p class="tdm-2-vsav-TH">2. Le système nerveux central</p>
+                        <p class="tdm-3-vsav-TH">L'encéphale</p>
+                        <p class="tdm-3-vsav-TH">La moelle épinière</p>
+                        <p class="tdm-3-vsav-TH">Les systèmes sympathique et parasympathique</p>
+                        <p class="tdm-3-vsav-TH">Les neurones</p>
+                        <p class="tdm-3-vsav-TH">La protection du système nerveux central</p>
+                    <p class="tdm-2-vsav-TH">3. Le système nerveux périphérique</p>
+                        <p class="tdm-3-vsav-TH">Les nerfs rachidiens</p>
+                        <p class="tdm-3-vsav-TH">Les nerfs crâniens</p>
+                    <div class="tdm-closer-TH"></div>
+                </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-2-6">
+                    <div class="tdm-bloc-TH">
+                    <p class="tdm-1-vsav-TH">2.6 Anatomie et physiologie des autres systèmes</p>
+                    <p class="tdm-2-vsav-TH">1. La peau</p>
+                    <p class="tdm-2-appro-TH">2. Le système urinaire</p>
+                    <p class="tdm-2-appro-TH">3. Le système digestif</p>
+                        <p class="tdm-3-appro-TH">Généralités</p>
+                        <p class="tdm-3-appro-TH">Le tube digestif</p>
+                        <p class="tdm-3-appro-TH">Les organes annexes</p>
+                    <p class="tdm-2-appro-TH">4. Les systèmes reproducteurs</p>
+                        <p class="tdm-3-appro-TH">Le système de reproduction féminin</p>
+                        <p class="tdm-3-appro-TH">Le système de reproduction masculin</p>
+                    <p class="tdm-2-appro-TH">5. Le système immunitaire</p>
+                        <p class="tdm-3-appro-TH">La défense non-spécifique</p>
+                        <p class="tdm-3-appro-TH">La défense spécifique</p>
+                    <p class="tdm-2-appro-TH">6. Le système endocrinien</p>
+                        <p class="tdm-3-appro-TH">Généralités</p>
+                        <p class="tdm-3-appro-TH">Les reins</p>
+                        <p class="tdm-3-appro-TH">Les glandes surrénales</p>
+                        <p class="tdm-3-appro-TH">Le pancréas</p>
+                        <p class="tdm-3-appro-TH">La thyroïde</p>
+                        <p class="tdm-3-appro-TH">Les parathyroïdes</p>
+                        <p class="tdm-3-appro-TH">L'hypothalamus et l'hypophyse</p>
+                        <p class="tdm-3-appro-TH">Les ovaires</p>
+                        <p class="tdm-3-appro-TH">Les testicules</p>
+                    <p class="tdm-2-appro-TH">7. Le système sensoriel</p>
+                        <p class="tdm-3-appro-TH">L'oreille</p>
+                        <p class="tdm-3-appro-TH">L'œil</p>
+                    <div class="tdm-closer-TH"></div>
+                </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-2-7">
+                <div class="tdm-bloc-TH">
+                    <p class="tdm-1-appro-TH">2.7 Planches anatomiques</p>
+                    <p class="tdm-2-appro-TH">1. Le membre supérieur</p>
+                    <p class="tdm-2-appro-TH">2. Le membre inférieur</p>
+                    <p class="tdm-2-appro-TH">3. Les voies aériennes</p>
+                    <p class="tdm-2-appro-TH">4. Le cœur et sa vascularisation</p>
+                    <p class="tdm-2-appro-TH">5. L'oreille / L'œil</p>
+                    <div class="tdm-closer-TH"></div>
+                </div>
+                </a>
+
+                <div class="som-sep-chap-th">3 - Sémiologie</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-3-0">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">3.0 Sémiologie</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-3-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">3.1 Sémiologie des signes respiratoires</p>
+                <p class="tdm-2-prompt-TH">1. Appréciation de la respiration</p>
+                    <p class="tdm-3-prompt-TH">Fréquence</p>
+                    <p class="tdm-3-prompt-TH">Amplitude</p>
+                    <p class="tdm-3-prompt-TH">Rythme</p>
+                    <p class="tdm-3-prompt-TH">Difficultés à parler ou compter</p>
+                    <p class="tdm-3-prompt-TH">Signes d'accompagnement</p>
+                <p class="tdm-2-vsav-TH">2. Évaluation de la respiration</p>
+                    <p class="tdm-3-vsav-TH">Critères cliniques</p>
+                    <p class="tdm-3-vsav-TH">La saturation pulsée en oxygène</p>
+                <p class="tdm-2-vsav-TH">3. Signes spécifiques</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-3-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">3.2 Sémiologie des signes circulatoires</p>
+                <p class="tdm-2-prompt-TH">1. Appréciation de la circulation</p>
+                    <p class="tdm-3-prompt-TH">Fréquence</p>
+                    <p class="tdm-3-prompt-TH">Amplitude</p>
+                    <p class="tdm-3-prompt-TH">Rythme</p>
+                    <p class="tdm-3-prompt-TH">Signes d'accompagnement</p>
+                <p class="tdm-2-vsav-TH">2. Évaluation de la circulation</p>
+                    <p class="tdm-3-vsav-TH">Critères cliniques</p>
+                    <p class="tdm-3-vsav-TH">La pression artérielle</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-3-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">3.3 Sémiologie des signes neurologiques</p>
+                <p class="tdm-2-prompt-TH">1. Appréciation de la conscience</p>
+                    <p class="tdm-3-vsav-TH">Perte de connaissance et coma</p>
+                    <p class="tdm-3-prompt-TH">Appréciation de la motricité et de la sensibilité</p>
+                    <p class="tdm-3-prompt-TH">Réaction pupillaire</p>
+                    <p class="tdm-3-prompt-TH">Les convulsions</p>
+                <p class="tdm-2-vsav-TH">2. Évaluation de la conscience</p>
+                    <p class="tdm-3-vsav-TH">Évaluation de l'ouverture des yeux</p>
+                    <p class="tdm-3-vsav-TH">Évaluation de la réponse verbale</p>
+                    <p class="tdm-3-vsav-TH">Évaluation de la réponse motrice</p>
+                    <p class="tdm-3-vsav-TH">Transmission du score de Glasgow</p>
+                <p class="tdm-2-vsav-TH">3. Signes accompagnant les atteintes neurologiques</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-3-4">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">3.4 Analyse de la plainte</p>
+                <p class="tdm-2-vsav-TH">1. Anamnèse</p>
+                <p class="tdm-2-vsav-TH">2. Évaluation de l'intensité de la douleur</p>
+                <p class="tdm-2-appro-TH">3. Évaluation d'une douleur abdomi</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-3-5">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">3.5 Température</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-3-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">Tableau 3.1&nbsp;: synthèse de la sémiologie des différentes fonctions</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-3-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">Tableau 3.2&nbsp;: signes de gravité des différentes fonctions</p>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">4 - Bilans</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-4-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">4.1 Généralités</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-4-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">4.2 Bilan circonstanciel</p>
+                <p class="tdm-2-prompt-TH">1. Scène&nbsp;: déterminer la nature de l'intervention</p>
+                <p class="tdm-2-prompt-TH">2. Sécurité&nbsp;: identifier les risques et assurer la sécurité de la victime et de l'intervention</p>
+                    <p class="tdm-3-prompt-TH">Identifier les risques prévisibles</p>
+                    <p class="tdm-3-prompt-TH">Assurer la sécurité de la victime en réalisant un dégagement d'urgence si nécessaire</p>
+                    <p class="tdm-3-prompt-TH">Sécuriser la zone d'intervention</p>
+                <p class="tdm-2-prompt-TH">3. Situation&nbsp;: évaluer le nombre, le type et l'état des victimes</p>
+                <p class="tdm-2-prompt-TH">4. Secours suffisants&nbsp;: demander des moyens de secours complémentaires</p>
+                <p class="tdm-2-prompt-TH">5. Corriger ou compléter les informations de départ</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-4-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">4.3 Bilan primaire</p>
+                <p class="tdm-2-prompt-TH">1. Principe général</p>
+                    <p class="tdm-3-prompt-TH">Sauvegarde</p>
+                    <p class="tdm-3-prompt-TH">Bilan ABCDE</p>
+                <p class="tdm-2-prompt-TH">2. Différents types de bilans primaires</p>
+                    <p class="tdm-3-prompt-TH">Bilan primaire de la victime consciente</p>
+                    <p class="tdm-3-prompt-TH">Bilan primaire de la victime inconsciente qui respire sans notion de traumatisme</p>
+                    <p class="tdm-3-prompt-TH">Bilan primaire de la victime inconsciente qui respire avec notion de traumatisme</p>
+                    <p class="tdm-3-prompt-TH">Bilan primaire de la victime en arrêt cardiaque (sauf le nouveau-né à la naissance)</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-4-4">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">4.4 Bilan secondaire</p>
+                <p class="tdm-2-vsav-TH">1. Généralités</p>
+                <p class="tdm-2-vsav-TH">2. Mesure des constantes</p>
+                <p class="tdm-2-vsav-TH">3. Interrogatoire (SAMPLER)</p>
+                <p class="tdm-2-vsav-TH">4. Examen complet de la tête aux pieds</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-4-5">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">4.5 Surveillance</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-4-6">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">4.6 Transmission du bilan</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Modalités de contact</p>
+                <p class="tdm-2-chef-a-TH">3. Modes de transmission</p>
+                <p class="tdm-2-chef-a-TH">4. Contenu du bilan transmis</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-4-7">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">4.7 Préparation à la (para)médicalisation</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-4-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">Procédure 4.1&nbsp;: bilan circonstanciel</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-4-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">Procédure 4.2&nbsp;: bilan primaire, évaluation de la criticité</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-4-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">Procédure 4.3&nbsp;: bilan secondaire</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-4-4">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">Procédure 4.4&nbsp;: récapitulatif du bilan</p>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">5 - Troubles et détresses respiratoires</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-5-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">5.1 Généralités</p>
+                <p class="tdm-2-prompt-TH">1. Définitions et causes</p>
+                <p class="tdm-2-prompt-TH">2. Signes généraux des troubles et des détresses respiratoires</p>
+                <p class="tdm-2-prompt-TH">3. Conduite à tenir générale</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-5-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">5.2 L'obstruction brutale des voies aériennes par un corps étranger</p>
+                <p class="tdm-2-prompt-TH">1. Généralités</p>
+                <p class="tdm-2-prompt-TH">2. L'obstruction complète</p>
+                    <p class="tdm-3-prompt-TH">Généralités et causes</p>
+                    <p class="tdm-3-prompt-TH">Signes spécifiques</p>
+                    <p class="tdm-3-prompt-TH">Conduite à tenir</p>
+                <p class="tdm-2-prompt-TH">3. L'obstruction partielle</p>
+                    <p class="tdm-3-prompt-TH">Généralités</p>
+                    <p class="tdm-3-prompt-TH">Signes spécifiques</p>
+                    <p class="tdm-3-prompt-TH">Conduite à tenir</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-5-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-appro-TH">5.3 L'arrêt respiratoire</p>
+                <p class="tdm-2-appro-TH">1. Généralités</p>
+                <p class="tdm-2-appro-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-appro-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-5-4">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">5.4 Les principales pathologies respiratoires</p>
+                <p class="tdm-2-chef-a-TH">1. L'asthme</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">2. L'œdème aigu du poumon</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">3. La décompensation d'une insuffisance respiratoire chronique</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">4. L'œdème des voies aériennes supérieures</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">5. Les autres pathologies respiratoires</p>
+                    <p class="tdm-3-chef-a-TH">Le pneumothorax, l'hémothorax</p>
+                    <p class="tdm-3-chef-a-TH">La dépression des centres nerveux respiratoires</p>
+                    <p class="tdm-3-chef-a-TH">L'inhalation du contenu de l'estomac</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-5-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">Procédure 5.1&nbsp;: prise en charge d'une victime présentant une obstruction brutale des voies aériennes</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-5-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-appro-TH">Procédure 5.2&nbsp;: prise en charge d'une victime présentant un arrêt respiratoire</p>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">6 - Troubles et détresses circulatoires</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-6-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">6.1 Généralités</p>
+                <p class="tdm-2-prompt-TH">1. Définition et causes</p>
+                    <p class="tdm-3-appro-TH">Tableau de choc cardiogénique</p>
+                    <p class="tdm-3-appro-TH">Tableau de choc hypovolémique</p>
+                    <p class="tdm-3-appro-TH">Tableau de choc distributif</p>
+                <p class="tdm-2-prompt-TH">2. Signes généraux des troubles et des détresses circulatoires</p>
+                <p class="tdm-2-prompt-TH">3. Conduite à tenir générale</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-6-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">6.2 L'arrêt cardiaque</p>
+                <p class="tdm-2-prompt-TH">1. Généralités</p>
+                <p class="tdm-2-prompt-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-prompt-TH">3. Conduite à tenir</p>
+                    <p class="tdm-3-prompt-TH">La réanimation cardio-pulmonaire en équipe avec matériel</p>
+                    <p class="tdm-3-prompt-TH">La réanimation cardio-pulmonaire sans matériel (sauveteur isolé)</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-6-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">6.3 Les hémorragies</p>
+                <p class="tdm-2-prompt-TH">1. Généralités</p>
+                <p class="tdm-2-prompt-TH">2. Les hémorragies externes</p>
+                    <p class="tdm-3-prompt-TH">Signes spécifiques</p>
+                    <p class="tdm-3-prompt-TH">Conduite à tenir face à une hémorragie externe</p>
+                <p class="tdm-2-prompt-TH">2. Les hémorragies internes extériorisées</p>
+                    <p class="tdm-3-prompt-TH">Signes spécifiques</p>
+                    <p class="tdm-3-prompt-TH">Conduite à tenir face à une hémorragie interne extériorisée</p>
+                <p class="tdm-2-prompt-TH">4. Les hémorragies internes</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-6-4">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">6.4 Les principales pathologies circulatoires</p>
+                <p class="tdm-2-chef-a-TH">1. Les insuffisances coronariennes</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Éléments spécifiques du bilan</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">2. L'embolie pulmonaire</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Éléments spécifiques du bilan</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">3. La dissection aortique</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">4. Les troubles du rythme</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-6-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">Procédure 6.1&nbsp;: prise en charge d'une victime présentant un arrêt cardiaque</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-6-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">Procédure 6.2&nbsp;: prise en charge d'une victime présentant une hémorragie externe (sauf thoracique et abdominale)</p>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">7 - Troubles et détresses neurologiques</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-7-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">7.1 Généralités</p>
+                <p class="tdm-2-prompt-TH">1. Définitions et causes</p>
+                <p class="tdm-2-prompt-TH">2. Signes généraux</p>
+                <p class="tdm-2-prompt-TH">3. Conduite à tenir générale</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-7-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">7.2 Les pertes de connaissance brèves ou syncopes</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-7-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">7.3 Les pertes de connaissance prolongées ou comas</p>
+                <p class="tdm-2-vsav-TH">1. Généralités</p>
+                <p class="tdm-2-vsav-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-vsav-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-7-4">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">7.4 Les principales pathologies neurologiques</p>
+                <p class="tdm-2-chef-a-TH">1. Les accidents vasculaires cérébraux et les hémorragies méningées</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">2. Les convulsions</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">3. Les convulsions hyperthermiques chez l'enfant</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">4. Les méningites</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-7-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">Procédure 7.1&nbsp;: prise en charge d'une victime inconsciente</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-7-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">Procédure 7.2&nbsp;: prise en charge d'une victime inconsciente qui vomit</p>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">8 - Maladies infectieuses et transmissibles</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-8-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">8.1 Généralités</p>
+                <p class="tdm-2-vsav-TH">1. Immunité et vaccination</p>
+                <p class="tdm-2-vsav-TH">2. Traitement</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-8-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">8.2 Les maladies transmises par le sang et les liquides biologiques</p>
+                <p class="tdm-2-vsav-TH">1. L'infection par le VIH et le SIDA</p>
+                <p class="tdm-2-vsav-TH">2. Les hépatites virales</p>
+                <p class="tdm-2-prompt-TH">3. Les accidents d'exposition au sang</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-8-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">8.3 Les maladies transmises par les voies respiratoires</p>
+                <p class="tdm-2-prompt-TH">1. Généralités</p>
+                <p class="tdm-2-appro-TH">2. Maladies</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-8-4">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">8.4 Les autres maladies contagieuses</p>
+                <p class="tdm-2-vsav-TH">1. Généralités</p>
+                <p class="tdm-2-vsav-TH">2. Les maladies à ectoparasites</p>
+                <p class="tdm-2-appro-TH">3. Les lésions ou les plaies cutanées surinfectées</p>
+                <p class="tdm-2-appro-TH">4. Les maladies à prions</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-8-5">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-appro-TH">8.5 Les maladies infectieuses non contagieuses</p>
+                <p class="tdm-2-appro-TH">1. Les maladies transmises par les tiques</p>
+                <p class="tdm-2-appro-TH">2. Les autres maladies infectieuses non contagieuses</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-8-6">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">8.6 Le risque biologique exceptionnel</p>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">9 - Pathologies diverses</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-9-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">9.1 Les malaises</p>
+                <p class="tdm-2-vsav-TH">1. Généralités</p>
+                <p class="tdm-2-vsav-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-vsav-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-9-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">9.2 Douleur thoracique</p>
+                <p class="tdm-2-vsav-TH">1. Généralités</p>
+                <p class="tdm-2-vsav-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-vsav-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-9-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">9.3 La spasmophilie et la tétanie</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-9-4">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">9.4 Le diabète et l'hypoglycémie</p>
+                <p class="tdm-2-vsav-TH">1. Généralités</p>
+                <p class="tdm-2-vsav-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-9-5">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">9.5 Les allergies</p>
+                <p class="tdm-2-vsav-TH">1. Généralités</p>
+                <p class="tdm-2-vsav-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-9-6">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-appro-TH">9.6 Les pathologies digestives</p>
+                <p class="tdm-2-appro-TH">1. L'ulcère de l'estomac ou du duodénum</p>
+                <p class="tdm-2-appro-TH">2. L'appendicite</p>
+                <p class="tdm-2-appro-TH">3. La péritonite</p>
+                <p class="tdm-2-appro-TH">4. Les gastro-entérites</p>
+                <p class="tdm-2-appro-TH">5. Les occlusions intestinales</p>
+                <p class="tdm-2-appro-TH">6. Les hépatites</p>
+                <p class="tdm-2-appro-TH">7. La cirrhose</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-9-7">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-appro-TH">9.7 Les pathologies urinaires</p>
+                <p class="tdm-2-appro-TH">1. La colique néphrétique</p>
+                <p class="tdm-2-appro-TH">2. Les infections urinaires</p>
+                <p class="tdm-2-vsav-TH">3. L'insuffisance rénale terminale</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-9-8">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-appro-TH">9.8 La drépanocytose</p>
+                <p class="tdm-2-appro-TH">1. Généralités</p>
+                <p class="tdm-2-appro-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-appro-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-9-10">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">9.10 Obésité</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">10 - La victime en état de crise</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-10-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">10.1 État de crise</p>
+                <p class="tdm-2-vsav-TH">1. Définition</p>
+                <p class="tdm-2-vsav-TH">2. Causes</p>
+                <p class="tdm-2-vsav-TH">3. Risques et conséquences</p>
+                <p class="tdm-2-vsav-TH">4. Signes et manifestations</p>
+                <p class="tdm-2-vsav-TH">5. Les réactions «&nbsp;silencieuses&nbsp;»</p>
+                <p class="tdm-2-vsav-TH">6. Les réactions «&nbsp;bruyantes&nbsp;»</p>
+                <p class="tdm-2-vsav-TH">7. Précisions</p>
+                <p class="tdm-2-vsav-TH">8. Autres réactions</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-10-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">10.2 Prise en charge d'une victime en état de crise</p>
+                <p class="tdm-2-prompt-TH">1. Principes de l'action de secours</p>
+                    <p class="tdm-3-prompt-TH">Abord relationnel de la victime</p>
+                    <p class="tdm-3-prompt-TH">Éléments essentiels dans la prise en charge</p>
+                <p class="tdm-2-vsav-TH">2. Conduite à tenir spécifique</p>
+                    <p class="tdm-3-vsav-TH">Lorsque la personne présente une réaction de type hypoactive (silencieuse)</p>
+                    <p class="tdm-3-vsav-TH">Lorsque la personne présente une réaction de type hyperactive (bruyante)</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-10-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">10.3 Contextes particuliers</p>
+                <p class="tdm-2-prompt-TH">1. La victime au comportement agressif / violent</p>
+                    <p class="tdm-3-prompt-TH">Contexte</p>
+                    <p class="tdm-3-prompt-TH">Les signes d'alerte d'un passage à l'acte violent</p>
+                    <p class="tdm-3-prompt-TH">Conduites à tenir spécifique</p>
+                <p class="tdm-2-vsav-TH">2. Les morts inattendues</p>
+                    <p class="tdm-3-vsav-TH">Contexte</p>
+                    <p class="tdm-3-vsav-TH">Conduite à tenir spécifique</p>
+                <p class="tdm-2-vsav-TH">3. Les victimes de violences</p>
+                    <p class="tdm-3-vsav-TH">Contexte</p>
+                    <p class="tdm-3-vsav-TH">Conduite à tenir spécifique</p>
+                    <p class="tdm-3-vsav-TH">Précisions</p>
+                <p class="tdm-2-vsav-TH">4. La crise suicidaire</p>
+                    <p class="tdm-3-vsav-TH">Contexte</p>
+                    <p class="tdm-3-vsav-TH">Signes et manifestations</p>
+                    <p class="tdm-3-vsav-TH">Conduite à tenir spécifique</p>
+                    <p class="tdm-3-vsav-TH">Précisions</p>
+                <p class="tdm-2-vsav-TH">5. Les événements exceptionnels</p>
+                    <p class="tdm-3-vsav-TH">Contexte</p>
+                    <p class="tdm-3-vsav-TH">Conduite à tenir spécifique</p>
+                    <p class="tdm-3-vsav-TH">Rappel sur les cellules d'urgence médico-psychologiques (CUMP)</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">11 - Intoxications</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-11-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">11.1 Généralités</p>
+                <p class="tdm-2-vsav-TH">1. Définition et mécanismes</p>
+                <p class="tdm-2-vsav-TH">2. Signes généraux des intoxications</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-11-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">11.2 Les intoxications médicamenteuses</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-11-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">11.3 Les intoxications par produits domestiques</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Les produits caustiques</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">3. Les produits à base de chlore</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-11-4">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">11.4 Intoxications par produits stupéfiants</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-11-5">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">11.5 L'intoxication éthylique</p>
+                <p class="tdm-2-vsav-TH">1. Généralités</p>
+                <p class="tdm-2-vsav-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-vsav-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-11-6">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">11.6 L'intoxication au monoxyde de carbone</p>
+                <p class="tdm-2-vsav-TH">1. Généralités</p>
+                <p class="tdm-2-vsav-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-vsav-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-11-7">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">11.7 L'intoxication par les fumées d'incendie</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-11-8">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">11.8 L'intoxication par toxiques de guerre</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Les différents toxiques de guerre et leurs effets</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">12 - Atteintes liées aux circonstances</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-12-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">12.1 Les accidents dus au froid</p>
+                <p class="tdm-2-chef-a-TH">1. L'hypothermie</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir générale</p>
+                <p class="tdm-2-chef-a-TH">2. Les gelures</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir générale</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-12-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">12.2 Les expositions prolongées à la chaleur</p>
+                <p class="tdm-2-chef-a-TH">1. L'insolation</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">2. L'épuisement lié à la chaleur</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-prompt-TH">3. Le coup de chaleur et l'hyperthermie maligne à l'effort</p>
+                    <p class="tdm-3-prompt-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-prompt-TH">Conduite à tenir</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-12-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">12.3 Les morsures et les piqûres</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-12-4">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">12.4 Les victimes soumises à une explosion</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Les lésions du blast primaire</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">3. Les autres types de lésions</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-12-5">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">12.5 Les compressions traumatiques des membres</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-12-6">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">12.6 Les pendaisons et les strangulations</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-12-7">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">12.7 Syndrome de suspension</p>
+                <p class="tdm-2-prompt-TH">1. Généralités</p>
+                <p class="tdm-2-prompt-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-prompt-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-12-8">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">12.8 Les accidents électriques</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-12-9">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">12.9 La noyade</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-12-10">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-appro-TH">12.10 Les accidents de plongée</p>
+                <p class="tdm-2-appro-TH">1. Généralités</p>
+                <p class="tdm-2-appro-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-appro-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-12-11">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">12.11 Les accidents liés à la foudre</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Conséquences potentielles</p>
+                <p class="tdm-2-chef-a-TH">2. Conduite à tenir</p>
+                    <p class="tdm-3-chef-a-TH">Rappels de sécurité</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-12-12">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">12.12 Les accidents liés aux avalanches</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Mécanisme des lésions</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-12-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">Procédure 12.1&nbsp;: prise en charge d'une victime présentant une compression traumatique de membre</p>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">13 - Atteintes de la peau</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-13-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">13.1 Les plaies</p>
+                <p class="tdm-2-prompt-TH">1. Généralités</p>
+                    <p class="tdm-3-prompt-TH">Définitions</p>
+                    <p class="tdm-3-prompt-TH">Risques</p>
+                <p class="tdm-2-prompt-TH">2. Éléments de gravité</p>
+                    <p class="tdm-3-vsav-TH">Mécanisme de formation des plaies</p>
+                    <p class="tdm-3-vsav-TH">Différents types de plaies et leur profondeur</p>
+                    <p class="tdm-3-vsav-TH">Localisation des plaies et leurs complications</p>
+                <p class="tdm-2-prompt-TH">3. Classification des plaies</p>
+                    <p class="tdm-3-prompt-TH">Les plaies simples</p>
+                    <p class="tdm-3-vsav-TH">Les plaies graves</p>
+                <p class="tdm-2-vsav-TH">4. Signes spécifiques</p>
+                <p class="tdm-2-prompt-TH">5. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-13-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">13.2 Les brûlures</p>
+                <p class="tdm-2-prompt-TH">1. Généralités</p>
+                    <p class="tdm-3-prompt-TH">Définitions</p>
+                    <p class="tdm-3-prompt-TH">Risques</p>
+                <p class="tdm-2-prompt-TH">2. Éléments de gravité</p>
+                    <p class="tdm-3-vsav-TH">Les causes de brûlures</p>
+                    <p class="tdm-3-vsav-TH">La profondeur des brûlures</p>
+                    <p class="tdm-3-vsav-TH">L'étendue des brûlures</p>
+                    <p class="tdm-3-vsav-TH">Les localisations des brûlures</p>
+                    <p class="tdm-3-vsav-TH">L'âge et les antécédents</p>
+                <p class="tdm-2-prompt-TH">3. Classification des brûlures</p>
+                    <p class="tdm-3-vsav-TH">Les brûlures simples</p>
+                    <p class="tdm-3-vsav-TH">Les brûlures graves</p>
+                <p class="tdm-2-vsav-TH">4. Signes spécifiques</p>
+                <p class="tdm-2-prompt-TH">5. Conduite à tenir</p>
+                <p class="tdm-2-prompt-TH">6. Conduite à tenir spécifique face aux brûlures chimiques</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">14 - Grossesse, accouchement et nouveau-né</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-14-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">14.1 Généralités</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-14-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">14.2 La grossesse et ses pathologies</p>
+                <p class="tdm-2-chef-a-TH">1. La grossesse normale</p>
+                <p class="tdm-2-chef-a-TH">2. La grossesse extra-utérine</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">3. Les hémorragies génitales</p>
+                    <p class="tdm-3-appro-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">4. Les contractions utérines avant 8 mois</p>
+                <p class="tdm-2-appro-TH">5. L'éclampsie</p>
+                    <p class="tdm-3-appro-TH">Généralités</p>
+                    <p class="tdm-3-appro-TH">Signes spécifiques</p>
+                    <p class="tdm-3-appro-TH">Conduite à tenir</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-14-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">14.3 L'accouchement et ses complications</p>
+                <p class="tdm-2-prompt-TH">1. L'accouchement normal</p>
+                    <p class="tdm-3-prompt-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-vsav-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">2. Les accouchements compliqués</p>
+                    <p class="tdm-3-chef-a-TH">L'accouchement par le siège</p>
+                    <p class="tdm-3-chef-a-TH">Les autres présentations</p>
+                    <p class="tdm-3-chef-a-TH">Circulaire du cordon</p>
+                    <p class="tdm-3-chef-a-TH">La procidence du cordon ombilical</p>
+                    <p class="tdm-3-chef-a-TH">Le nouveau-né coiffé</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-14-4">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">14.4 La prise en charge du nouveau-né à la naissance</p>
+                <p class="tdm-2-prompt-TH">1. Le nouveau-né va bien</p>
+                    <p class="tdm-3-prompt-TH">L'évaluation</p>
+                    <p class="tdm-3-prompt-TH">Conduite à tenir standard</p>
+                <p class="tdm-2-prompt-TH">2. La réanimation du nouveau-né à la naissance</p>
+                    <p class="tdm-3-prompt-TH">L'évaluation</p>
+                    <p class="tdm-3-prompt-TH">Conduite à tenir</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-14-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">Procédure 14.1&nbsp;: prise en charge d'une parturiente</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-14-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">Procédure 14.2&nbsp;: prise en charge du nouveau-né à la naissance</p>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">15 - Traumatologie</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-15-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">15.1 Généralités</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-15-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">15.2 Les traumatismes des membres</p>
+                <p class="tdm-2-vsav-TH">1. Les entorses</p>
+                    <p class="tdm-3-vsav-TH">Généralités</p>
+                    <p class="tdm-3-vsav-TH">Signes spécifiques</p>
+                    <p class="tdm-3-vsav-TH">Conduite à tenir</p>
+                <p class="tdm-2-prompt-TH">2. Les luxations</p>
+                    <p class="tdm-3-prompt-TH">Généralités</p>
+                    <p class="tdm-3-vsav-TH">Signes spécifiques</p>
+                    <p class="tdm-3-prompt-TH">Conduite à tenir</p>
+                <p class="tdm-2-prompt-TH">3. Les fractures</p>
+                    <p class="tdm-3-vsav-TH">Généralités</p>
+                    <p class="tdm-3-vsav-TH">Signes spécifiques</p>
+                    <p class="tdm-3-prompt-TH">Conduite à tenir</p>
+                    <p class="tdm-3-vsav-TH">Cas particuliers</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-15-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">15.3 Les traumatismes de la tête</p>
+                <p class="tdm-2-chef-a-TH">1. Les traumatismes cranio-cérébraux</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-prompt-TH">Conduite à tenir</p>
+                <p class="tdm-2-chef-a-TH">2. Les traumatismes maxillo-faciaux</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                    <p class="tdm-3-chef-a-TH">Cas particulier</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-15-4">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">15.4 Les traumatismes du rachis</p>
+                <p class="tdm-2-prompt-TH">1. Généralités</p>
+                <p class="tdm-2-vsav-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-prompt-TH">3. Conduite à tenir</p>
+                    <p class="tdm-3-prompt-TH">Cas particuliers</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-15-5">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">15.5 Les traumatismes thoraciques</p>
+                <p class="tdm-2-vsav-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-prompt-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-15-6">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">15.6 Les traumatismes abdominaux</p>
+                <p class="tdm-2-vsav-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-prompt-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-15-7">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">15.7 Les traumatismes du bassin</p>
+                <p class="tdm-2-vsav-TH">1. Généralités</p>
+                <p class="tdm-2-vsav-TH">2. Risques et conséquences</p>
+                <p class="tdm-2-chef-a-TH">3. Signes spécifiques</p>
+                <p class="tdm-2-prompt-TH">4. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-15-8">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">15.8 Le traumatisé sévère</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-15-9">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">15.9 L'amputation</p>
+                <p class="tdm-2-prompt-TH">1. Généralités</p>
+                <p class="tdm-2-vsav-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-prompt-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-15-1">
+                    <div class="tdm-bloc-TH">
+                    <p class="tdm-1-prompt-TH">Procédure 15.1&nbsp;: prise en charge d'une victime traumatisée du rachis</p>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">16 - Secours routier</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-16-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">16.1 Généralité</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-16-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">16.2 Les sécurités passives et leurs risques</p>
+                <p class="tdm-2-prompt-TH">1. L'airbag</p>
+                    <p class="tdm-3-prompt-TH">La localisation des airbags</p>
+                    <p class="tdm-3-prompt-TH">Les risques</p>
+                    <p class="tdm-3-prompt-TH">Conduite à tenir</p>
+                <p class="tdm-2-prompt-TH">2. Les prétensionneurs de ceintures pyrotechniques</p>
+                <p class="tdm-2-vsav-TH">3. Les protections anti-retournement</p>
+                    <p class="tdm-3-vsav-TH">Localisation</p>
+                    <p class="tdm-3-vsav-TH">Conduite à tenir</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-16-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">16.3 Conduite à tenir en secours routier</p>
+                <p class="tdm-2-prompt-TH">1. Tenue du personnel</p>
+                <p class="tdm-2-prompt-TH">2. Sécurisation de l'intervention et bilan circonstanciel</p>
+                <p class="tdm-2-prompt-TH">3. L'abord de la victime</p>
+                <p class="tdm-2-chef-a-TH">4. L'extraction de la victime</p>
+                    <p class="tdm-3-chef-a-TH">La victime, ne présente pas de détresse vitale, n'est pas incarcérée</p>
+                    <p class="tdm-3-chef-a-TH">La victime présente une détresse vitale, n'est pas incarcérée</p>
+                    <p class="tdm-3-chef-a-TH">La victime est incarcérée, ou son état ne permet  pas de l'extraire dans les meilleures conditions  par rapport aux pathologies présentées</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-16-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">Procédure 16.1&nbsp;: prise en charge d'une victime traumatisée dans un véhicule</p>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">17 - Immobilisation, relevage et transport</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-17-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">17.1 Les immobilisations</p>
+                <p class="tdm-2-prompt-TH">1. Généralités</p>
+                <p class="tdm-2-vsav-TH">2. Matériels</p>
+                <p class="tdm-2-prompt-TH">3. Immobilisation des membres</p>
+                    <p class="tdm-3-vsav-TH">Principe général</p>
+                    <p class="tdm-3-vsav-TH">Conduite à tenir</p>
+                <p class="tdm-2-vsav-TH">4. Immobilisation du rachis</p>
+                    <p class="tdm-3-vsav-TH">Principe général</p>
+                    <p class="tdm-3-prompt-TH">Conduite à tenir</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-17-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">17.2 Les relevages</p>
+                <p class="tdm-2-prompt-TH">1. Généralités</p>
+                <p class="tdm-2-vsav-TH">2. Les moyens de relevage</p>
+                    <p class="tdm-3-vsav-TH">Les brancards</p>
+                    <p class="tdm-3-vsav-TH">Les autres dispositifs de portage</p>
+                <p class="tdm-2-chef-a-TH">3. Les techniques de relevage</p>
+                    <p class="tdm-3-chef-a-TH">Principes généraux des techniques</p>
+                    <p class="tdm-3-vsav-TH">Préparation de la victime</p>
+                    <p class="tdm-3-vsav-TH">Préparation d'un dispositif de portage</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-17-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">17.3 Le brancardage et le transport</p>
+                <p class="tdm-2-vsav-TH">1. Le brancardage</p>
+                <p class="tdm-2-vsav-TH">2. Le transport</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">18 - Hygiène et asepsie</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-18-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">18.1 Généralités</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-18-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">18.2 Précautions limitant la transmission des infections</p>
+                <p class="tdm-2-prompt-TH">1. Précautions standards d'hygiène et d'asepsie</p>
+                <p class="tdm-2-prompt-TH">2. Règles particulières d'hygiène et d'asepsie</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-18-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">18.3 Gestion des déchets</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-18-4">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">18.4 Risque biologique et protection du personnel</p>
+                <p class="tdm-2-prompt-TH">1. Accident d'exposition au sang et aux liquides biologiques</p>
+                <p class="tdm-2-prompt-TH">2. Victime porteuse d'ectoparasites (poux, gale…)</p>
+                <p class="tdm-2-prompt-TH">3. Intervention avec risque de contamination par voie respiratoire</p>
+                <p class="tdm-2-vsav-TH">4. Intervention avec risque biologique exceptionnel (NRBC)</p>
+                <p class="tdm-2-vsav-TH">5. Matériel de protection du personnel</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">19 - Situation à multiples victimes</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-19-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">19.1 Généralités</p>
+                <p class="tdm-2-prompt-TH">1. Types de situation à multiples victimes (SMV)</p>
+                <p class="tdm-2-chef-a-TH">2. Facteurs aggravants</p>
+                <p class="tdm-2-chef-a-TH">3. Principes d'action des secours</p>
+                <p class="tdm-2-prompt-TH">4. Repérage en cas de nombreuses victimes</p>
+                <p class="tdm-2-chef-a-TH">5. ORSEC NOVI</p>
+                    <p class="tdm-3-chef-a-TH">Principe</p>
+                    <p class="tdm-3-chef-a-TH">Chaîne médicale</p>
+                    <p class="tdm-3-chef-a-TH">Le dénombrement des victimes</p>
+                    <p class="tdm-3-chef-a-TH">Les différents services participants</p>
+                <p class="tdm-2-appro-TH">6. Facteurs dimensionnants</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-19-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">19.2 Conduite à tenir</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-19-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">19.3 Situations particulières</p>
+                <p class="tdm-2-chef-a-TH">1. Actions terroristes</p>
+                <p class="tdm-2-chef-a-TH">2. Le damage control</p>
+                <p class="tdm-2-chef-a-TH">3. Situation à caractère chimique</p>
+                <p class="tdm-2-chef-a-TH">4. Situation à caractère radiologique</p>
+                <p class="tdm-2-chef-a-TH">5. Situation à caractère biologique</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-p-19-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">Procédure 19.1&nbsp;: repérage selon la méthodologie START</p>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">20 - Spécificité de la prise en charge pédiatrique</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-20-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">20.1 Généralités pédiatriques4</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-20-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">20.2 L'enfant</p>
+                <p class="tdm-2-appro-TH">1. Le nouveau-né</p>
+                <p class="tdm-2-appro-TH">2 . Le développement psychomoteur de l'enfant</p>
+                <p class="tdm-2-appro-TH">3. Particularités anatomo-physiologiques</p>
+                    <p class="tdm-3-appro-TH">Les voies aériennes supérieures</p>
+                    <p class="tdm-3-prompt-TH">Les particularités circulatoires</p>
+                    <p class="tdm-3-prompt-TH">Les particularités neurologiques</p>
+                    <p class="tdm-3-prompt-TH">Les particularités de régulation thermique</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-20-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">20.3 Le bilan primaire pédiatrique</p>
+                <p class="tdm-2-prompt-TH">1. Généralités</p>
+                <p class="tdm-2-prompt-TH">2. Étape A - Airways - prise en charge des voies aériennes supérieures et protection de la colonne cervicale</p>
+                <p class="tdm-2-prompt-TH">3. Étape B - Breathing - Ventilation</p>
+                <p class="tdm-2-prompt-TH">4. Étape C - Circulation - Circulation</p>
+                    <p class="tdm-3-prompt-TH">Les signes d'anomalies circulatoires</p>
+                <p class="tdm-2-prompt-TH">5. Étape D - Disability - Déficit neurologique</p>
+                    <p class="tdm-3-prompt-TH">Les signes d'anomalies neurologiques</p>
+                <p class="tdm-2-prompt-TH">6. Étape E - Exposition - Exposition et environnement</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-20-4">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-prompt-TH">20.4 Le bilan secondaire pédiatrique</p>
+                    <p class="tdm-3-prompt-TH">Partie systématique</p>
+                    <p class="tdm-3-prompt-TH">Partie spécifique</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-20-5">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">20.5 Les pathologies</p>
+                <p class="tdm-2-chef-a-TH">1. Les troubles et les détresses respiratoires</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">La bronchiolite</p>
+                    <p class="tdm-3-chef-a-TH">La laryngite</p>
+                    <p class="tdm-3-chef-a-TH">L'asthme</p>
+                    <p class="tdm-3-chef-a-TH">Le syndrome de pénétration ou inhalation de corps étranger</p>
+                <p class="tdm-2-chef-a-TH">2. La déshydratation</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Signes spécifiques</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir spécifique</p>
+                <p class="tdm-2-chef-a-TH">3. Les maladies infectieuses</p>
+                    <p class="tdm-3-chef-a-TH">Fièvre</p>
+                    <p class="tdm-3-chef-a-TH">Les convulsions hyperthermiques</p>
+                    <p class="tdm-3-chef-a-TH">Le purpura fulminans</p>
+                <p class="tdm-2-chef-a-TH">4. Le malaise grave du nourrisson</p>
+                <p class="tdm-2-chef-a-TH">5. La mort inattendue du nourrisson</p>
+                    <p class="tdm-3-chef-a-TH">Généralités</p>
+                    <p class="tdm-3-chef-a-TH">Conduite à tenir</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-20-6">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">20.6 La suspicion de maltraitance</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-20-7">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-appro-TH">20.7 Les traumatismes</p>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-20-8">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-vsav-TH">20.8 Transport et déplacement</p>
+                    </div>
+                </a>
+
+                <div class="som-sep-chap-th">21 - Spécificité de la prise en charge de la personne âgée</div>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-21-1">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">21.1 Généralités gériatriques</p>
+                    <p class="tdm-3-chef-a-TH">La dépendance</p>
+                    <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-21-2">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-appro-TH">21.2 Les maladies dégénératives</p>
+                <p class="tdm-2-appro-TH">1. Généralités</p>
+                    <p class="tdm-3-appro-TH">La maladie d'Alzheimer</p>
+                    <p class="tdm-3-appro-TH">La maladie de Parkinson</p>
+                <p class="tdm-2-appro-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-appro-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+
+                <a href="SUAP_2022_tome_1_TH_web#chap-21-3">
+                    <div class="tdm-bloc-TH">
+                <p class="tdm-1-chef-a-TH">21.3 Relevage de personne impotente</p>
+                <p class="tdm-2-chef-a-TH">1. Généralités</p>
+                <p class="tdm-2-chef-a-TH">2. Signes spécifiques</p>
+                <p class="tdm-2-chef-a-TH">3. Conduite à tenir</p>
+                <div class="tdm-closer-TH"></div>
+                    </div>
+                </a>
+    </div>
+
+
+
+    <br>
+
+    <a href="SUAP_2022_tome_1_TH_web#contenu-lexique">
+         <p class="som-2-det-txt-TH">Lexique</p>
+    </a>
+    <a href="SUAP_2022_tome_1_TH_web#ouverture-maj">
+        <p class="som-2-det-txt-TH">Tableaux de suivi des mises à jour</p>
+    </a>
+    </div>
+    <!-- bloc TH -->
+
+ <!-- bloc FT -->
+    <div  class="bloc-FT">
+
+<div id="open-bloc-P" class="som-1-chap-FT" onclick="tier2open('bloc-p')">
+    <p class="som-bloc-num-FT">P</p>
+    <p class="sommaire-titre-1-FT">psychologie</p>
+</div>
+
+<div id="bloc-p" class="bloc-lignes-FT unshow">
+    <a href ="#bandeau-P-01"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">P.01</div> <div class="sommaire-titre-2-prompt-FT">L'abord relationnel en pratique</div></div></a>
+    <a href ="#bandeau-P-02"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">P.02</div> <div class="sommaire-titre-2-vsav-FT">Évaluer l'impact psychologique</div></div></a>
+    <a href ="#bandeau-P-03"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">P.03</div> <div class="sommaire-titre-2-vsav-FT">Stabiliser l'état psychophysiologique d'une victime</div></div></a>
+    <a href ="#bandeau-P-04"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">P.04</div> <div class="sommaire-titre-2-vsav-FT">L'écoute active</div></div></a>
+    <a href ="#bandeau-P-05"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">P.05</div> <div class="sommaire-titre-2-vsav-FT">La respiration contrôlée</div></div></a>
+    <a href ="#bandeau-P-06"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">P.06</div> <div class="sommaire-titre-2-vsav-FT">Les techniques de focalisation / défocalisation attentionnelle</div></div></a>
+    <a href ="#bandeau-P-07"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">P.07</div> <div class="sommaire-titre-2-prompt-FT">Intervenir auprès d'un enfant</div></div></a>
+</div>
+
+<div id="open-bloc-h" class="som-1-chap-FT" onclick="tier2open('bloc-h')">
+    <p class="som-bloc-num-FT">H</p>
+    <p class="sommaire-titre-1-FT">Hygiène</p>
+</div>
+
+<div id="bloc-h" class="bloc-lignes-FT unshow">
+    <a href ="#bandeau-H-01"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">H.01</div> <div class="sommaire-titre-2-prompt-FT">Lavage des mains à l'eau et savon</div></div></a>
+    <a href ="#bandeau-H-02"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">H.02</div> <div class="sommaire-titre-2-prompt-FT">Friction des mains avec une solution hydroalcoolique</div></div></a>
+    <a href ="#bandeau-H-03"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">H.03</div> <div class="sommaire-titre-2-prompt-FT">Utilisation des détergents et désinfectants </div></div></a>
+    <a href ="#bandeau-H-04"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">H.04</div> <div class="sommaire-titre-2-vsav-FT">Nettoyage et désinfection des VSAV entre deux victimes</div></div></a>
+    <a href ="#bandeau-H-05"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">H.05</div> <div class="sommaire-titre-2-prompt-FT">Nettoyage et désinfection du matériel</div></div></a>
+    <a href ="#bandeau-H-06"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">H.06</div> <div class="sommaire-titre-2-vsav-FT">Désinfection simple des VSAV</div></div></a>
+    <a href ="#bandeau-H-07"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">H.07</div> <div class="sommaire-titre-2-vsav-FT">Désinfection approfondie des VSAV</div></div></a>
+    <a href ="#bandeau-H-08"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">H.08</div> <div class="sommaire-titre-2-prompt-FT">Retrait de gants à usage unique</div></div></a>
+    <a href ="#bandeau-H-09"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">H.09</div> <div class="sommaire-titre-2-prompt-FT">Éliminer les déchets d'activité de soins à risque infectieux et assimilés (DASRIA)</div></div></a>
+</div>
+
+
+<div id="open-bloc-g" class="som-1-chap-FT" onclick="tier2open('bloc-g')">
+    <p class="som-bloc-num-FT">g</p>
+    <p class="sommaire-titre-1-FT">Gestes techniques sans matériel</p>
+</div>
+
+
+<div id="bloc-g" class="bloc-lignes-FT unshow">
+    <a href ="#bandeau-G-01"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">G.01</div> <div class="sommaire-titre-2-vsav-FT"> Interrogatoire de la victime</div></div></a>
+    <a href ="#bandeau-G-02"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.02</div> <div class="sommaire-titre-2-prompt-FT"> Désobstruction au moyen des claques dans le dos</div></div></a>
+    <a href ="#bandeau-G-03"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.03</div> <div class="sommaire-titre-2-prompt-FT"> Désobstruction par compressions abdominales chez l'adulte et l'enfant</div></div></a>
+    <a href ="#bandeau-G-04"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.04</div> <div class="sommaire-titre-2-prompt-FT"> Désobstruction par compressions thoraciques chez le nourrisson</div></div></a>
+    <a href ="#bandeau-G-05"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.05</div> <div class="sommaire-titre-2-prompt-FT"> Désobstruction par compressions thoraciques chez une personne obèse, un malade alité ou une femme enceinte</div></div></a>
+    <a href ="#bandeau-G-06"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.06</div> <div class="sommaire-titre-2-prompt-FT"> Libération des voies aériennes par bascule de la tête en arrière</div></div></a>
+    <a href ="#bandeau-G-07"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.07</div> <div class="sommaire-titre-2-prompt-FT"> Libération des voies aériennes par subluxation de la mandibule</div></div></a>
+    <a href ="#bandeau-G-08"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.08</div> <div class="sommaire-titre-2-prompt-FT"> Libération des voies aériennes sur une victime assise</div></div></a>
+    <a href ="#bandeau-G-09"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.09</div> <div class="sommaire-titre-2-prompt-FT"> Apprécier ou évaluer la respiration</div></div></a>
+    <a href ="#bandeau-G-10"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.10</div> <div class="sommaire-titre-2-prompt-FT"> Arrêt d'une hémorragie au moyen d'une compression directe</div></div></a>
+    <a href ="#bandeau-G-11"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.11</div> <div class="sommaire-titre-2-prompt-FT"> Arrêt d'une hémorragie au moyen d'un point de compression artériel</div></div></a>
+    <a href ="#bandeau-G-12"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.12</div> <div class="sommaire-titre-2-prompt-FT"> Apprécier ou évaluer la circulation</div></div></a>
+    <a href ="#bandeau-G-13"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.13</div> <div class="sommaire-titre-2-prompt-FT"> Compressions thoraciques manuelles</div></div></a>
+    <a href ="#bandeau-G-14"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.14</div> <div class="sommaire-titre-2-prompt-FT"> Stabilisation du rachis cervical&nbsp;: maintien de la tête en position neutre</div></div></a>
+    <a href ="#bandeau-G-15"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.15</div> <div class="sommaire-titre-2-prompt-FT"> Mise en position latérale de sécurité (PLS)</div></div></a>
+    <a href ="#bandeau-G-16"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.16</div> <div class="sommaire-titre-2-prompt-FT"> Retrait d'un casque en équipe</div></div></a>
+    <a href ="#bandeau-G-17"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.17</div> <div class="sommaire-titre-2-prompt-FT"> Retrait d'un casque par un sapeur-pompier</div></div></a>
+    <a href ="#bandeau-G-18"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.18</div> <div class="sommaire-titre-2-prompt-FT"> Retournement d'une victime en équipe</div></div></a>
+    <a href ="#bandeau-G-19"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.19</div> <div class="sommaire-titre-2-prompt-FT"> Retournement d'urgence à un sapeur-pompier</div></div></a>
+    <a href ="#bandeau-G-20"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.20</div> <div class="sommaire-titre-2-prompt-FT"> Dégagement d'urgence</div></div></a>
+    <a href ="#bandeau-G-21"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.21</div> <div class="sommaire-titre-2-prompt-FT"> Roulement au sol</div></div></a>
+    <a href ="#bandeau-G-22"><div class="sommaire-ligne-appro-FT"><div class="sommaire-bloc-num-FT">G.22</div> <div class="sommaire-titre-2-appro-FT"> Réalignement de membre</div></div></a>
+    <a href ="#bandeau-G-23"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.23</div> <div class="sommaire-titre-2-prompt-FT"> Positions d'attente et de transport</div></div></a>
+    <a href ="#bandeau-G-24"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">G.24</div> <div class="sommaire-titre-2-prompt-FT"> Repérage en cas de nombreuses victimes</div></div></a>
+</div>
+
+
+<div id="open-bloc-m" class="som-1-chap-FT" onclick="tier2open('bloc-m')">
+    <p class="som-bloc-num-FT">M</p>
+    <p class="sommaire-titre-1-FT">Gestes techniques avec matériel</p>
+</div>
+
+<div id="bloc-m" class="bloc-lignes-FT unshow">
+    <a href ="#bandeau-M-01"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">M.01</div> <div class="sommaire-titre-2-prompt-FT"> Recherche d'une détresse vitale</div></div></a>
+    <a href ="#bandeau-M-02"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">M.02</div> <div class="sommaire-titre-2-vsav-FT"> Gestes du bilan secondaire</div></div></a>
+    <a href ="#bandeau-M-03"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">M.03</div> <div class="sommaire-titre-2-prompt-FT"> Aspiration de mucosités</div></div></a>
+    <a href ="#bandeau-M-04"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">M.04</div> <div class="sommaire-titre-2-prompt-FT"> Aspiration du nouveau-né</div></div></a>
+    <a href ="#bandeau-M-05"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">M.05</div> <div class="sommaire-titre-2-prompt-FT"> Mise en place d'une canule oropharyngée</div></div></a>
+    <a href ="#bandeau-M-06"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">M.06</div> <div class="sommaire-titre-2-prompt-FT"> Utilisation d'une bouteille d'oxygène</div></div></a>
+<a href ="#bandeau-M-07"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">M.07</div> <div class="sommaire-titre-2-prompt-FT"> Administration d'oxygène par inhalation</div></div></a>
+<a href ="#bandeau-M-08"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">M.08</div> <div class="sommaire-titre-2-prompt-FT"> Ventilation artificielle à l'aide d'un insufflateur manuel</div></div></a>
+<div class="sommaire-ligne-FT"><div class="sommaire-bloc-num-non-FT">M.09</div> <div class="sommaire-titre-2-non-FT"> Ventilation artificielle à l'aide d'un masque de poche</div></div>
+    <a href ="#bandeau-M-10"><div class="sommaire-ligne-chef-a-FT"><div class="sommaire-bloc-num-FT">M.10</div> <div class="sommaire-titre-2-chef-a-FT"> Aide à l'intubation</div></div></a>
+    <a href ="#bandeau-M-11"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">M.11</div> <div class="sommaire-titre-2-vsav-FT"> Mesure de la saturation pulsatile en oxygène</div></div></a>
+    <a href ="#bandeau-M-12"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">M.12</div> <div class="sommaire-titre-2-vsav-FT"> Mesure du CO expiré et de l'HbCO</div></div></a>
+    <a href ="#bandeau-M-13"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">M.13</div> <div class="sommaire-titre-2-prompt-FT"> Arrêt d'une hémorragie au moyen d'un pansement compressif</div></div></a>
+    <a href ="#bandeau-M-14"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">M.14</div> <div class="sommaire-titre-2-prompt-FT"> Arrêt d'une hémorragie au moyen d'un packing de plaie</div></div></a>
+    <a href ="#bandeau-M-15"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">M.15</div> <div class="sommaire-titre-2-prompt-FT"> Arrêt d'une hémorragie par la pose du garrot</div></div></a>
+    <a href ="#bandeau-M-16"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">M.16</div> <div class="sommaire-titre-2-prompt-FT"> Mise en œuvre d'un défibrillateur automatisé externe (DAE)</div></div></a>
+<div class="sommaire-ligne-FT"><div class="sommaire-bloc-num-non-FT">M.17</div> <div class="sommaire-titre-2-non-FT"> Compressions thoraciques à l'aide du CPR-meter</div></div>
+    <a href ="#bandeau-M-18"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">M.18</div> <div class="sommaire-titre-2-vsav-FT"> Mesure de la pression artérielle</div></div></a>
+    <a href ="#bandeau-M-19"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">M.19</div> <div class="sommaire-titre-2-vsav-FT"> Mesure de la glycémie capillaire</div></div></a>
+    <a href ="#bandeau-M-20"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">M.20</div> <div class="sommaire-titre-2-vsav-FT"> Mesure de la température corporelle</div></div></a>
+    <a href ="#bandeau-M-21"><div class="sommaire-ligne-chef-a-FT"><div class="sommaire-bloc-num-FT">M.21</div> <div class="sommaire-titre-2-chef-a-FT"> Préparation et aide à la pose d'une perfusion</div></div></a>
+    <a href ="#bandeau-M-22"><div class="sommaire-ligne-chef-a-FT"><div class="sommaire-bloc-num-FT">M.22</div> <div class="sommaire-titre-2-chef-a-FT"> Aide à la préparation d'un médicament injectable ou aérosol</div></div></a>
+    <a href ="#bandeau-M-23"><div class="sommaire-ligne-chef-a-FT"><div class="sommaire-bloc-num-FT">M.23</div> <div class="sommaire-titre-2-chef-a-FT"> Aide à la prise de médicaments</div></div></a>
+    <a href ="#bandeau-M-24"><div class="sommaire-ligne-prompt-FT"><div class="sommaire-bloc-num-FT">M.24</div> <div class="sommaire-titre-2-prompt-FT"> Clampage et section du cordon ombilical</div></div></a>
+    <a href ="#bandeau-M-25"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">M.25</div> <div class="sommaire-titre-2-vsav-FT"> Réalisation d'une surveillance électrocardioscopique avec un moniteur multiparamétrique</div></div></a>
+</div>
+
+<div id="open-bloc-s" class="som-1-chap-FT" onclick="tier2open('bloc-s')">
+    <p class="som-bloc-num-FT">S</p>
+    <p class="sommaire-titre-1-FT">Soins et pansement</p>
+</div>
+
+<div id="bloc-s" class="bloc-lignes-FT unshow">
+    <a href ="#bandeau-S-01"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">S.01</div> <div class="sommaire-titre-2-vsav-FT"> Pansement</div></div></a>
+    <a href ="#bandeau-S-02"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">S.02</div> <div class="sommaire-titre-2-vsav-FT"> Pansement avec filet tubulaire</div></div></a>
+    <a href ="#bandeau-S-03"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">S.03</div> <div class="sommaire-titre-2-vsav-FT"> Pansement avec bande</div></div></a>
+    <a href ="#bandeau-S-04"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">S.04</div> <div class="sommaire-titre-2-vsav-FT"> Emballage au moyen d'un pansement stérile</div></div></a>
+    <a href ="#bandeau-S-05"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">S.05</div> <div class="sommaire-titre-2-vsav-FT"> Emballage des brûlures au moyen de compresses hydrogel stériles</div></div></a>
+    <a href ="#bandeau-S-06"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">S.06</div> <div class="sommaire-titre-2-vsav-FT"> Prise en charge d'un membre sectionné</div></div></a>
+    <a href ="#bandeau-S-07"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">S.07</div> <div class="sommaire-titre-2-vsav-FT"> Prise en charge d'une plaie thoracique&nbsp;: le pansement trois côtés</div></div></a>
+    <a href ="#bandeau-S-08"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">S.08</div> <div class="sommaire-titre-2-vsav-FT"> Application de froid</div></div></a>
+</div>
+
+
+<div id="open-bloc-i" class="som-1-chap-FT" onclick="tier2open('bloc-i')">
+    <p class="som-bloc-num-FT">I</p>
+    <p class="sommaire-titre-1-FT">Immobilisations</p>
+</div>
+
+<div id="bloc-i" class="bloc-lignes-FT unshow">
+    <a href ="#bandeau-I-01"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">I.01</div> <div class="sommaire-titre-2-vsav-FT"> Restriction du rachis au moyen d'un collier cervical</div></div></a>
+    <a href ="#bandeau-I-02"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">I.02</div> <div class="sommaire-titre-2-vsav-FT"> Restriction du rachis au moyen d'une attelle cervico-thoracique</div></div></a>
+    <a href ="#bandeau-I-03"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">I.03</div> <div class="sommaire-titre-2-vsav-FT"> Retournement d'une victime à plat ventre au moyen d'un plan dur</div></div></a>
+    <a href ="#bandeau-I-04"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">I.04</div> <div class="sommaire-titre-2-vsav-FT"> Prise en charge d'une victime traumatisée debout au moyen du plan dur</div></div></a>
+    <a href ="#bandeau-I-05"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">I.05</div> <div class="sommaire-titre-2-vsav-FT"> Immobilisation d'une victime sur le dos au moyen d'un plan dur</div></div></a>
+    <a href ="#bandeau-I-06"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">I.06</div> <div class="sommaire-titre-2-vsav-FT"> Immobilisation d'une victime sur un plan dur avec des sangles</div></div></a>
+    <a href ="#bandeau-I-07"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">I.07</div> <div class="sommaire-titre-2-vsav-FT"> Immobilisation d'une victime au moyen d'un matelas immobilisateur à dépression (MID)</div></div></a>
+    <a href ="#bandeau-I-08"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">I.08</div> <div class="sommaire-titre-2-vsav-FT"> Immobilisation d'un membre au moyen d'une attelle à dépression</div></div></a>
+    <a href ="#bandeau-I-09"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">I.09</div> <div class="sommaire-titre-2-vsav-FT"> Immobilisation d'un membre au moyen d'une attelle modelable</div></div></a>
+    <a href ="#bandeau-I-10"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">I.10</div> <div class="sommaire-titre-2-vsav-FT"> Immobilisation d'un membre supérieur au moyen d'écharpes</div></div></a>
+    <a href ="#bandeau-I-11"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">I.11</div> <div class="sommaire-titre-2-vsav-FT"> Mise en place d'une attelle de traction du membre inférieur</div></div></a>
+<div class="sommaire-ligne-FT"><div class="sommaire-bloc-num-non-FT">I.12</div> <div class="sommaire-titre-2-non-FT"> Le maintien du bassin en «&nbsp;position fermée&nbsp;»</div></div>
+    <a href ="#bandeau-I-13"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">I.13</div> <div class="sommaire-titre-2-vsav-FT"> Contention pelvienne</div></div></a>
+</div>
+
+<div id="open-bloc-d" class="som-1-chap-FT" onclick="tier2open('bloc-d')">
+    <p class="som-bloc-num-FT">D</p>
+    <p class="sommaire-titre-1-FT">Relevage, déplacement, brancardage</p>
+</div>
+
+<div id="bloc-d" class="bloc-lignes-FT unshow">
+    <a href ="#bandeau-D-01"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.01</div> <div class="sommaire-titre-2-vsav-FT"> Aide à la marche</div></div></a>
+    <a href ="#bandeau-D-02"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.02</div> <div class="sommaire-titre-2-vsav-FT"> Déplacement d'une victime non valide</div></div></a>
+    <a href ="#bandeau-D-03"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.03</div> <div class="sommaire-titre-2-vsav-FT"> Relevage d'une victime à l'aide d'un brancard cuillère</div></div></a>
+    <a href ="#bandeau-D-04"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.04</div> <div class="sommaire-titre-2-vsav-FT"> Relevage d'une victime à trois sapeurs-pompiers&nbsp;: pont simple</div></div></a>
+    <a href ="#bandeau-D-05"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.05</div> <div class="sommaire-titre-2-vsav-FT"> Relevage d'une victime à trois sapeurs-pompiers&nbsp;: pont néerlandais</div></div></a>
+    <a href ="#bandeau-D-06"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.06</div> <div class="sommaire-titre-2-vsav-FT"> Relevage d'une victime à trois sapeurs-pompiers&nbsp;: technique de la cuillère</div></div></a>
+    <a href ="#bandeau-D-07"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.07</div> <div class="sommaire-titre-2-vsav-FT"> Transfert d'une victime à l'aide d'une alèse portoir</div></div></a>
+    <a href ="#bandeau-D-08"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.08</div> <div class="sommaire-titre-2-vsav-FT"> Relevage d'une victime à quatre sapeurs-pompiers&nbsp;: pont amélioré</div></div></a>
+    <a href ="#bandeau-D-09"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.09</div> <div class="sommaire-titre-2-vsav-FT"> Relevage d'une victime à quatre sapeurs-pompiers&nbsp;: pont néerlandais</div></div></a>
+    <a href ="#bandeau-D-10"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.10</div> <div class="sommaire-titre-2-vsav-FT"> Relevage d'une victime à trois sapeurs-pompiers&nbsp;: technique du retournement</div></div></a>
+    <a href ="#bandeau-D-11"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.11</div> <div class="sommaire-titre-2-vsav-FT"> Relevage d'une victime en position particulière</div></div></a>
+    <a href ="#bandeau-D-12"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.12</div> <div class="sommaire-titre-2-vsav-FT"> Préparation d'un dispositif de portage</div></div></a>
+    <a href ="#bandeau-D-13"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.13</div> <div class="sommaire-titre-2-vsav-FT"> Arrimage d'une victime sur un brancard</div></div></a>
+    <a href ="#bandeau-D-14"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.14</div> <div class="sommaire-titre-2-vsav-FT"> Brancardage&nbsp;: départ, marche et arrêt du brancard</div></div></a>
+    <a href ="#bandeau-D-15"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.15</div> <div class="sommaire-titre-2-vsav-FT"> Brancardage&nbsp;: franchissement d'un obstacle à trois sapeurs-pompiers</div></div></a>
+    <a href ="#bandeau-D-16"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.16</div> <div class="sommaire-titre-2-vsav-FT"> Brancardage&nbsp;: franchissement d'un obstacle à quatre sapeurs-pompiers</div></div></a>
+    <a href ="#bandeau-D-17"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.17</div> <div class="sommaire-titre-2-vsav-FT"> Brancardage à travers un passage étroit</div></div></a>
+    <a href ="#bandeau-D-18"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.18</div> <div class="sommaire-titre-2-vsav-FT"> Brancardage dans une pente ou un escalier</div></div></a>
+    <a href ="#bandeau-D-19"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.19</div> <div class="sommaire-titre-2-vsav-FT"> Brancardage&nbsp;: transférer une victime dans un VSAV</div></div></a>
+    <a href ="#bandeau-D-20"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.20</div> <div class="sommaire-titre-2-vsav-FT"> Brancardage&nbsp;: chaise de transport</div></div></a>
+    <a href ="#bandeau-D-21"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.21</div> <div class="sommaire-titre-2-vsav-FT"> Extraction latérale d'une victime en position assise côté conducteur</div></div></a>
+    <a href ="#bandeau-D-22"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.22</div> <div class="sommaire-titre-2-vsav-FT"> Extraction latérale d'une victime en position allongée côté passager</div></div></a>
+    <a href ="#bandeau-D-23"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.23</div> <div class="sommaire-titre-2-vsav-FT"> Extraction axiale d'une victime dans un véhicule</div></div></a>
+    <a href ="#bandeau-D-24"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.24</div> <div class="sommaire-titre-2-vsav-FT"> Extraction d'une victime affalée sur le capot d'un véhicule</div></div></a>
+    <a href ="#bandeau-D-25"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.25</div> <div class="sommaire-titre-2-vsav-FT"> Extraction d'une victime dans un véhicule immobilisé sur le toit</div></div></a>
+    <a href ="#bandeau-D-26"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.26</div> <div class="sommaire-titre-2-vsav-FT"> Extraction d'une victime dans un véhicule immobilisé sur le côté</div></div></a>
+    <a href ="#bandeau-D-27"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.27</div> <div class="sommaire-titre-2-vsav-FT"> Extraction d'une victime ceinturée dans un véhicule sur le toit</div></div></a>
+    <a href ="#bandeau-D-28"><div class="sommaire-ligne-vsav-FT"><div class="sommaire-bloc-num-FT">D.28</div> <div class="sommaire-titre-2-vsav-FT"> Retournement sur le dos d'une victime extraite en position ventrale</div></div></a>
+    </div>
+
+</div>
+<!-- bloc FT -->
+
+    </div>
+
+
+
+
+    <script>
+
+        function checkfiltreEnteteSom(){
+
+
+            /* suppression des sommaires detailles */
+
+            /* let det = document.getElementsByClassName('det-sommaire');
+
+            console.log('sup som-det' + det);
+
+                for(let i = 0; i < det.length; i++){
+
+                if(!det[i].classList.contains("unshow")){
+                    det[i].classList.add("unshow");
+                }
+                }   */
+
+            /* suppression des sommaires detailles */
+
+
+
+
+        const applyfiltretagsomm = localStorage.getItem('filtre');
+
+        console.log('imgSOM-FT '+ applyfiltretagsomm);
+
+        if(applyfiltretagsomm!=null){
+
+        switch (applyfiltretagsomm) {
+          case 'suap':
+                console.log("imgSOM-FT SUAP");
+          break;
+
+          case 'prompt':
+            console.log("imgSOM-FT prompt");
+            let t1 = document.getElementById("image-flt-som-prompt");
+            t1.classList.remove("unshow");
+
+          break;
+
+          case 'vsav':
+            console.log("imgSOM-FT vsav");
+            let t2 = document.getElementById("image-flt-som-vsav");
+            t2.classList.remove("unshow");
+          break;
+
+          case 'appro':
+            console.log("imgSOM-FT appro");
+            let t3 = document.getElementById("image-flt-som-appro");
+            t3.classList.remove("unshow");
+          break;
+
+          case 'chefagres':
+          console.log("imgSOM-FT chef-a");
+            let t4 = document.getElementById("image-flt-som-chef-a");
+            t4.classList.remove("unshow");
+          break;
+
+
+          default:
+            console.log('erreur filtre SUAP - detail sommaire');
+        }
+      } else return;
+
+        }
+
+        window.addEventListener('DOMContentLoaded', (event) => {
+        checkfiltreEnteteSom();
+    });
+    </script>
+
+<!-- doctype temporaire -->
+<!-- </body></html>

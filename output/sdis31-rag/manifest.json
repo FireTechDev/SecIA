@@ -1,0 +1,16 @@
+{
+  "chunk_count": 456,
+  "section_count": 247,
+  "books": {
+    "fiches_techniques": 153,
+    "theorie": 303
+  },
+  "audiences": {
+    "vsav": 133,
+    "prompt": 212,
+    "approfondissement": 18,
+    "chef_agres": 93
+  },
+  "avg_chars": 3225.8,
+  "max_chars": 4500
+}
